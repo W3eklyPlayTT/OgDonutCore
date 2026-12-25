@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 21
+  item-2:
+    material: IRON_INGOT
+    amount: 13
+trade-item:
+  material: BLAST_FURNACE

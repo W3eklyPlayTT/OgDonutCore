@@ -1,0 +1,179 @@
+progress-icon:
+  display-name: '&#00f986ᴍᴏʙ ᴅʀᴏᴘѕ'
+  material: BONE
+  amount: 1
+  lore:
+    - '&fSell mob drops and loot materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ᴍᴏʙ ᴅʀᴏᴘѕ'
+  material: BONE
+  amount: 1
+  lore:
+    - '&fSell mob drops and loot materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar%&f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+  enchantments:
+    - 'DAMAGE_ALL:1'
+base-multiplier: 1.0
+inventory-slot: 11
+progress-title: 'ᴍᴏʙ ᴅʀᴏᴘѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  FEATHER:
+    price-per-unit: 6
+  STRING:
+    price-per-unit: 0.5
+  COOKED_CHICKEN:
+    price-per-unit: 8
+  CHICKEN:
+    price-per-unit: 8
+  GLOW_INK_SAC:
+    price-per-unit: 165
+  BEEF:
+    price-per-unit: 1
+  LEATHER:
+    price-per-unit: 40
+  COOKED_COD:
+    price-per-unit: 2
+  DRAGON_BREATH:
+    price-per-unit: 5
+  CRYING_OBSIDIAN:
+    price-per-unit: 25
+  DECORATED_POT:
+    price-per-unit: 4
+  BREEZE_ROD:
+    price-per-unit: 3
+  HEAVY_CORE:
+    price-per-unit: 5000
+  CLAY_BALL:
+    price-per-unit: 0.30
+  WITHER_SKELETON_SKULL:
+    price-per-unit: 500
+  SKELETON_SKULL:
+    price-per-unit: 100
+  BARREL:
+    price-per-unit: 2
+  LANTERN:
+    price-per-unit: 10
+  STONECUTTER:
+    price-per-unit: 5
+  CARTOGRAPHY_TABLE:
+    price-per-unit: 5
+  CREEPER_HEAD:
+    price-per-unit: 500
+  FLETCHING_TABLE:
+    price-per-unit: 5
+  ZOMBIE_HEAD:
+    price-per-unit: 500
+  PIGLIN_HEAD:
+    price-per-unit: 500
+  FIRE_CHARGE:
+    price-per-unit: 5
+  SMITHING_TABLE:
+    price-per-unit: 5
+  GRINDSTONE:
+    price-per-unit: 5
+  LOOM:
+    price-per-unit: 5
+  BLAST_FURNACE:
+    price-per-unit: 5
+  SOUL_CAMPFIRE:
+    price-per-unit: 5
+  SMOKER:
+    price-per-unit: 5
+  COMPOSTER:
+    price-per-unit: 5
+  SOUL_LANTERN:
+    price-per-unit: 5
+  ARMADILLO_SCUTE:
+    price-per-unit: 0.30
+  CRAFTER:
+    price-per-unit: 5
+  COD:
+    price-per-unit: 2
+  PORKCHOP:
+    price-per-unit: 2
+  COOKED_PORKCHOP:
+    price-per-unit: 2
+  PUFFERFISH:
+    price-per-unit: 5
+  RABBIT_HIDE:
+    price-per-unit: 5
+  COOKED_RABBIT:
+    price-per-unit: 22
+  RABBIT:
+    price-per-unit: 6
+  COOKED_SALMON:
+    price-per-unit: 2
+  SALMON:
+    price-per-unit: 6
+  MUTTON:
+    price-per-unit: 4
+  COOKED_MUTTON:
+    price-per-unit: 3
+  SNOWBALL:
+    price-per-unit: 0.27
+  INK_SAC:
+    price-per-unit: 55
+  BONE_MEAL:
+    price-per-unit: 1
+  TROPICAL_FISH:
+    price-per-unit: 1
+  SEAGRASS:
+    price-per-unit: 2
+  BOWL:
+    price-per-unit: 3
+  ROTTEN_FLESH:
+    price-per-unit: 1
+  SPIDER_EYE:
+    price-per-unit: 0.5
+  ENDER_PEARL:
+    price-per-unit: 2
+  POPPY:
+    price-per-unit: 1
+  BLAZE_ROD:
+    price-per-unit: 2
+  PRISMARINE_SHARD:
+    price-per-unit: 11
+  PRISMARINE_CRYSTALS:
+    price-per-unit: 16
+  WET_SPONGE:
+    price-per-unit: 440
+  TOTEM_OF_UNDYING:
+    price-per-unit: 375
+  EMERALD:
+    price-per-unit: 8
+  GHAST_TEAR:
+    price-per-unit: 30
+  GUNPOWDER:
+    price-per-unit: 1
+  MAGMA_CREAM:
+    price-per-unit: 3
+  PHANTOM_MEMBRANE:
+    price-per-unit: 5
+  ARROW:
+    price-per-unit: 1
+  SADDLE:
+    price-per-unit: 500
+  SHULKER_SHELL:
+    price-per-unit: 10
+  SLIME_BALL:
+    price-per-unit: 16
+  BAKED_POTATO:
+    price-per-unit: 30
+  COPPER_INGOT:
+    price-per-unit: 15
+  FISHING_ROD:
+    price-per-unit: 8

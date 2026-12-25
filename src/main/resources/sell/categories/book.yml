@@ -1,0 +1,35 @@
+progress-icon:
+  display-name: '&#00f986ᴇɴᴄʜᴀɴᴛᴇᴅ ʙᴏᴏᴋѕ'
+  material: BOOK
+  amount: 1
+  lore:
+    - '&fSell books and entchanted books to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ᴇɴᴄʜᴀɴᴛᴇᴅ ʙᴏᴏᴋѕ'
+  material: BOOK
+  amount: 1
+  lore:
+    - '&fSell books and entchanted books to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 15
+progress-title: 'ᴇɴᴄʜᴀɴᴛᴇᴅ ʙᴏᴏᴋѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  BOOK:
+    price-per-unit: 1
+  ENCHANTED_BOOK:
+    price-per-unit: 20

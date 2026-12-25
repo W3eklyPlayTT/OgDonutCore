@@ -1,0 +1,39 @@
+Title: "&8Balance Leaderboard"
+Size: 54
+content-slots: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+
+player-item:
+  name: "&#08fb7b%player%"
+  lore:
+    - "&#ffffffMoney: %balance%"
+    - "&#08fb7b(#%rank%)"
+
+items:
+  most-money:
+    slot: 47
+    material: EMERALD
+    name: "&#08fb7bMOST MONEY"
+    lore:
+      - "&#ffffffClick to refresh"
+  search:
+    slot: 49
+    material: OAK_SIGN
+    name: "&#08fb7bSEARCH"
+    lore:
+      - "&#ffffffClick to search"
+  back:
+    slot: 45
+    material: ARROW
+    name: "&#08fb7bBACK"
+    lore:
+      - "&#ffffffClick to go to the previous page"
+  next:
+    slot: 53
+    material: ARROW
+    name: "&#08fb7bNEXT"
+    lore:
+      - "&#ffffffClick to go to the next page"
+
+messages:
+  search-prompt: "&#08fb7bType a player name to search, or type cancel."
+  search-not-found: "&cNo player named %player% was found."

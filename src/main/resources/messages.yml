@@ -1,0 +1,118 @@
+messages:
+  discord-message:
+    message: "&7ᴊᴏɪɴ ᴛʜᴇ sᴇʀᴠᴇʀ ɴᴀᴍᴇ ᴄᴏᴍᴍᴜɴɪᴛʏ\n&7&l•&r &7&ndiscord.gg/example"
+    enabled: true
+    type: CHAT
+  store-message:
+    message: "&7ᴠɪsɪᴛ ᴛʜᴇ sᴇʀᴠᴇʀ ɴᴀᴍᴇ sᴛᴏʀᴇ\n&7&l•&r &7&nhttps://store.example.com"
+    enabled: true
+    type: CHAT
+  night-vision-enabled:
+    message: "&aNight vision enabled."
+    enabled: true
+    type: ACTION_BAR
+  night-vision-disabled:
+    message: "&cNight vision disabled."
+    enabled: true
+    type: ACTION_BAR
+  private-message-sender:
+    message: "&7YOU &7-> &7%target%: &7%message%"
+    enabled: true
+    type: CHAT
+  private-message-receiver:
+    message: "&7%sender% &7-> &7YOU: &7%message%"
+    enabled: true
+    type: CHAT
+  player-is-ignoring:
+    message: "#e00202This player is ignoring you."
+    enabled: true
+    type: CHAT
+  msg-disabled:
+    message: "#e00202%player% has their messages disabled."
+    enabled: true
+    type: CHAT
+  messages-enabled:
+    message: "&7Messages have been enabled."
+    enabled: true
+    type: CHAT
+  messages-disabled:
+    message: "#e00202Messages have been disabled."
+    enabled: true
+    type: CHAT
+  cannot-message-yourself:
+    message: "#e00202You cannot message yourself."
+    enabled: true
+    type: CHAT
+  no-one-to-reply:
+    message: "#e00202No one to reply to."
+    enabled: true
+    type: CHAT
+  player-not-found:
+    message: "#e00202Player not found."
+    enabled: true
+    type: CHAT
+  chat-enabled:
+    message: "&aPublic chat enabled."
+    enabled: true
+    type: CHAT
+  chat-disabled:
+    message: "&cPublic chat disabled."
+    enabled: true
+    type: CHAT
+  chat-disabled-by-staff:
+    message: "&cYour public chat has been disabled by staff."
+    enabled: true
+    type: CHAT
+  chat-disabled-other:
+    message: "&aDisabled public chat for %player%."
+    enabled: true
+    type: CHAT
+  chat-bypass-enabled:
+    message: "&aChat bypass enabled."
+    enabled: true
+    type: CHAT
+  chat-bypass-disabled:
+    message: "&cChat bypass disabled."
+    enabled: true
+    type: CHAT
+  chat-filter-doxx:
+    message: "&cThat message contains personal information."
+    enabled: true
+    type: CHAT
+  chat-filter-swear:
+    message: "&cPlease keep chat clean."
+    enabled: true
+    type: CHAT
+  chat-filter-spam:
+    message: "&cPlease slow down and avoid repeating messages."
+    enabled: true
+    type: CHAT
+  chat-filter-leak:
+    message: "&cThat message contains restricted information."
+    enabled: true
+    type: CHAT
+  no-permission:
+    message: "&cYou don't have permission."
+    enabled: true
+    type: CHAT
+
+chat:
+  format: "%luckperms_prefix%[%player%]: &f%message%"
+  filters:
+    doxx:
+      enabled: true
+    swear:
+      enabled: true
+      words: ["examplebadword"]
+      # Add server-approved regex patterns here. Invalid patterns are ignored and logged.
+      regex: []
+    spam:
+      enabled: true
+      # Minimum delay between accepted public messages.
+      min-interval-ms: 750
+      # Maximum identical messages allowed in this rolling window.
+      repeat-window-seconds: 5
+      max-identical-messages: 2
+    leak:
+      enabled: true
+      words: ["example-secret"]

@@ -1,0 +1,135 @@
+progress-icon:
+  display-name: '&#00f986ᴏʀᴇѕ'
+  material: DIAMOND
+  amount: 1
+  lore:
+    - '&fSell ores and mining materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ᴏʀᴇѕ'
+  material: DIAMOND
+  amount: 1
+  lore:
+    - '&fSell ores and mining materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 10
+progress-title: 'ᴏʀᴇѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  COAL_ORE:
+    price-per-unit: 30
+  DEEPSLATE_COAL_ORE:
+    price-per-unit: 4
+  IRON_ORE:
+    price-per-unit: 17
+  DEEPSLATE_IRON_ORE:
+    price-per-unit: 20
+  COPPER_ORE:
+    price-per-unit: 22
+  DEEPSLATE_COPPER_ORE:
+    price-per-unit: 28
+  GOLD_ORE:
+    price-per-unit: 22
+  DEEPSLATE_GOLD_ORE:
+    price-per-unit: 37
+  REDSTONE_ORE:
+    price-per-unit: 13
+  DEEPSLATE_REDSTONE_ORE:
+    price-per-unit: 40
+  EMERALD_ORE:
+    price-per-unit: 22
+  DEEPSLATE_EMERALD_ORE:
+    price-per-unit: 1100
+  LAPIS_ORE:
+    price-per-unit: 4
+  DEEPSLATE_LAPIS_ORE:
+    price-per-unit: 40
+  DEEPSLATE_DIAMOND_ORE:
+    price-per-unit: 200
+  NETHER_GOLD_ORE:
+    price-per-unit: 26
+  NETHER_QUARTZ_ORE:
+    price-per-unit: 4
+  DIAMOND_ORE:
+    price-per-unit: 110
+  DIAMOND_BLOCK:
+    price-per-unit: 1200
+  NETHERITE_BLOCK:
+    price-per-unit: 250000
+  EMERALD_BLOCK:
+    price-per-unit: 80
+  REDSTONE_BLOCK:
+    price-per-unit: 500
+  IRON_BLOCK:
+    price-per-unit: 50
+  LAPIS_BLOCK:
+    price-per-unit: 79
+  GOLD_BLOCK:
+    price-per-unit: 50
+  COPPER_BLOCK:
+    price-per-unit: 27
+  CHARCOAL:
+    price-per-unit: 13
+  COAL:
+    price-per-unit: 13
+  RAW_IRON:
+    price-per-unit: 20
+  RAW_GOLD:
+    price-per-unit: 44
+  DIAMOND:
+    price-per-unit: 130
+  QUARTZ:
+    price-per-unit: 5
+  RAW_COPPER:
+    price-per-unit: 22
+  IRON_INGOT:
+    price-per-unit: 5
+  COPPER_INGOT:
+    price-per-unit: 15
+  GOLD_INGOT:
+    price-per-unit: 5
+  NETHERITE_INGOT:
+    price-per-unit: 27500
+  AMETHYST_CLUSTER:
+    price-per-unit: 4
+  LARGE_AMETHYST_BUD:
+    price-per-unit: 30
+  MEDIUM_AMETHYST_BUD:
+    price-per-unit: 22
+  SMALL_AMETHYST_BUD:
+    price-per-unit: 17
+  AMETHYST_SHARD:
+    price-per-unit: 55
+  ECHO_SHARD:
+    price-per-unit: 33
+  CLAY:
+    price-per-unit: 8
+  LAPIS_LAZULI:
+    price-per-unit: 8
+  IRON_NUGGET:
+    price-per-unit: 0.5
+  GOLD_NUGGET:
+    price-per-unit: 0.5
+  ANCIENT_DEBRIS:
+    price-per-unit: 660
+  NETHERITE_SCRAP:
+    price-per-unit: 3300
+  GLOWSTONE_DUST:
+    price-per-unit: 1
+  REDSTONE:
+    price-per-unit: 55
+  BRICK:
+    price-per-unit: 5

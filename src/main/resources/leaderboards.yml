@@ -1,0 +1,29 @@
+# Leaderboard3 Configuration
+
+# How often (in seconds) to refresh the leaderboard cache.
+# Minimum value is 60 seconds.
+refresh-rate: 300
+
+# Number of players shown per page.
+players-per-page: 45
+
+# How many players to cache per leaderboard type.
+cache-size: 100
+
+sounds:
+  click-inventory: BLOCK_TRIPWIRE_CLICK_ON
+  success: ENTITY_PLAYER_LEVELUP
+  error: ENTITY_VILLAGER_NO
+
+chat-format:
+  enabled: true
+  format:
+    - '&7%player%'
+    - '&7&m----------'
+    - '&a&l$&f Money &a%balance%'
+    - '&4🗡&f Kills &c%kills%'
+    - '&e⌚&f Playtime &e%playtime%'
+    - '&6☠&f Deaths &e%deaths%'
+    - '&5★&f Shards &5%shards%'
+    - '&7&m----------'
+    - '&7Click to view stats'

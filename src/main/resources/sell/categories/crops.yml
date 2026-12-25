@@ -1,0 +1,127 @@
+progress-icon:
+  display-name: '&#00f986ᴄʀᴏᴘѕ'
+  material: WHEAT
+  amount: 1
+  lore:
+    - '&fSell crops and farming materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ᴄʀᴏᴘѕ'
+  material: WHEAT
+  amount: 1
+  lore:
+    - '&fSell crops and farming materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar%&f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 9
+progress-title: 'ᴄʀᴏᴘѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  COOKED_BEEF:
+    price-per-unit: 5
+  VINE:
+    price-per-unit: 3
+  WHEAT:
+    price-per-unit: 20
+  BEETROOT:
+    price-per-unit: 10
+  CARROT:
+    price-per-unit: 7
+  POTATO:
+    price-per-unit: 7
+  POISONOUS_POTATO:
+    price-per-unit: 435
+  MELON:
+    price-per-unit: 6
+  PUMPKIN:
+    price-per-unit: 17
+  BAMBOO:
+    price-per-unit: 3
+  COCOA_BEANS:
+    price-per-unit: 11
+  CACTUS:
+    price-per-unit: 11
+  SWEET_BERRIES:
+    price-per-unit: 4
+  SUGAR_CANE:
+    price-per-unit: 3
+  RED_MUSHROOM:
+    price-per-unit: 1
+  BROWN_MUSHROOM:
+    price-per-unit: 1
+  KELP:
+    price-per-unit: 3
+  SEA_PICKLE:
+    price-per-unit: 2
+  GLOW_BERRIES:
+    price-per-unit: 4
+  WHEAT_SEEDS:
+    price-per-unit: 2
+  PUMPKIN_SEEDS:
+    price-per-unit: 4
+  MELON_SEEDS:
+    price-per-unit: 4
+  BEETROOT_SEEDS:
+    price-per-unit: 2
+  TORCHFLOWER_SEEDS:
+    price-per-unit: 3
+  TORCHFLOWER:
+    price-per-unit: 4
+  NETHER_WART:
+    price-per-unit: 16
+  SPRUCE_SAPLING:
+    price-per-unit: 3
+  TWISTING_VINES:
+    price-per-unit: 5
+  NETHER_SPROUTS:
+    price-per-unit: 5
+  CRIMSON_FUNGUS:
+    price-per-unit: 2
+  BONE_MEAL:
+    price-per-unit: 1
+  JUNGLE_SAPLING:
+    price-per-unit: 3
+  BIRCH_SAPLING:
+    price-per-unit: 3
+  OAK_SAPLING:
+    price-per-unit: 3
+  CHERRY_SAPLING:
+    price-per-unit: 3
+  DARK_OAK_SAPLING:
+    price-per-unit: 3
+  ACACIA_SAPLING:
+    price-per-unit: 3
+  WARPED_FUNGUS:
+    price-per-unit: 4
+  HANGING_ROOTS:
+    price-per-unit: 2
+  CRIMSON_ROOTS:
+    price-per-unit: 2
+  WARPED_ROOTS:
+    price-per-unit: 2
+  AZALEA:
+    price-per-unit: 1
+  FLOWERING_AZALEA:
+    price-per-unit: 2
+  WEEPING_VINES:
+    price-per-unit: 5
+  CHORUS_FLOWER:
+    price-per-unit: 4
+  CHORUS_FRUIT:
+    price-per-unit: 3
+  BIG_DRIPLEAF:
+    price-per-unit: 3
+  SMALL_DRIPLEAF:
+    price-per-unit: 3

@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 4
+  item-2:
+    material: COAL
+    amount: 22
+trade-item:
+  material: NOTE_BLOCK

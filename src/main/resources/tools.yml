@@ -1,0 +1,23 @@
+tools:
+  drill:
+    default-hours: 48
+    material: NETHERITE_PICKAXE
+    display-name: '&b3x3 Drill'
+    lore:
+      - '&7Mines a 3x3 area.'
+      - '&7Time remaining: &f%hours% hours'
+  sellaxe:
+    material: NETHERITE_AXE
+    display-name: '&aSell Axe'
+    lore:
+      - '&7Right-click a chest to sell'
+      - '&7all sellable contents inside.'
+  treeaxe:
+    material: DIAMOND_AXE
+    display-name: '&6Tree Axe'
+    lore:
+      - '&7Chops connected logs.'
+    max-logs: 256
+
+messages:
+  drill-expired: '&cThis drill has expired.'

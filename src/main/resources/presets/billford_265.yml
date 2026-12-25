@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 8
+  item-2:
+    material: COAL
+    amount: 18
+trade-item:
+  material: ARMOR_STAND

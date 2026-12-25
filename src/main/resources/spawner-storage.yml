@@ -1,0 +1,33 @@
+Size: 54
+Navigation:
+  Next-Page:
+    material: ARROW
+    slot: 53
+    display-name: "&#34ee80ɴᴇxᴛ ᴘᴀɢᴇ"
+    lore:
+      - "&fClick to go to the next page"
+  Prev-Page:
+    material: ARROW
+    slot: 45
+    display-name: "&#34ee80ᴘʀᴇᴠɪᴏᴜs ᴘᴀɢᴇ"
+    lore:
+        - "&fClick to go to the previous page"
+items:
+  spawner-icon:
+    slot: 49
+
+  drop-all:
+    material: DROPPER
+    slot: 50
+    display-name: "&#34ee80ᴅʀᴏᴘ ᴘᴀɢᴇ ʟᴏᴏᴛ"
+    lore:
+      - "&fClick to drop the loot on this page"
+      - "&7Items drop where you are looking"
+
+  sell-all:
+    material: GOLD_INGOT
+    slot: 48
+    display-name: "&#34ee80ѕᴇʟʟ ᴀʟʟ"
+    lore:
+      - "&fClick to sell all mob drops!"
+      - "&7Sells all items in storage"

@@ -1,0 +1,71 @@
+progress-icon:
+  display-name: '&#00f986ꜰɪѕʜ'
+  material: TROPICAL_FISH
+  amount: 1
+  lore:
+    - '&fSell fish and other fishing loot to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ꜰɪѕʜ'
+  material: TROPICAL_FISH
+  amount: 1
+  lore:
+    - '&fSell fish and other fishing loot to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 13
+progress-title: 'ꜰɪѕʜ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  TROPICAL_FISH:
+    price-per-unit: 1
+  PUFFERFISH:
+    price-per-unit: 5
+  TROPICAL_FISH_BUCKET:
+    price-per-unit: 5
+  PUFFERFISH_BUCKET:
+    price-per-unit: 5
+  COD:
+    price-per-unit: 6
+  COOKED_COD:
+    price-per-unit: 2
+  COD_BUCKET:
+    price-per-unit: 5
+  SALMON_BUCKET:
+    price-per-unit: 5
+  SALMON:
+    price-per-unit: 5
+  FISHING_ROD:
+    price-per-unit: 8
+  BOWL:
+    price-per-unit: 3
+  NAME_TAG:
+    price-per-unit: 200
+  NAUTILUS_SHELL:
+    price-per-unit: 100
+  SADDLE:
+    price-per-unit: 10
+  LILY_PAD:
+    price-per-unit: 4
+  LEATHER:
+    price-per-unit: 40
+  COOKED_SALMON:
+    price-per-unit: 8
+  AXOLOTL_BUCKET:
+    price-per-unit: 30
+  TADPOLE_BUCKET:
+    price-per-unit: 10
+  HEART_OF_THE_SEA:
+    price-per-unit: 400

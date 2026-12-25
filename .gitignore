@@ -1,0 +1,16 @@
+# Maven build output
+/target/
+
+# JVM crash and replay logs
+/hs_err_pid*.log
+/replay_pid*.log
+
+# Local tooling that is unrelated to the plugin source
+/.github/modernize/
+
+# IDE and operating-system files
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+Thumbs.db

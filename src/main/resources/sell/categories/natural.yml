@@ -1,0 +1,261 @@
+progress-icon:
+  display-name: '&#00f986ɴᴀᴛʀᴜᴀʟ ɪᴛᴇᴍѕ'
+  material: OAK_LEAVES
+  amount: 1
+  lore:
+    - '&fSell natrual materials and trees materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ɴᴀᴛʀᴜᴀʟ ɪᴛᴇᴍѕ'
+  material: OAK_LEAVES
+  amount: 1
+  lore:
+    - '&fSell natrual materials and trees materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 12
+progress-title: 'ɴᴀᴛʀᴜᴀʟ ɪᴛᴇᴍѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  OAK_LOG:
+    price-per-unit: 16
+  SPRUCE_LOG:
+    price-per-unit: 16
+  BIRCH_LOG:
+    price-per-unit: 16
+  JUNGLE_LOG:
+    price-per-unit: 16
+  ACACIA_LOG:
+    price-per-unit: 16
+  DARK_OAK_LOG:
+    price-per-unit: 16
+  CRIMSON_STEM:
+    price-per-unit: 16
+  WARPED_STEM:
+    price-per-unit: 16
+  STRIPPED_OAK_LOG:
+    price-per-unit: 16
+  STRIPPED_SPRUCE_LOG:
+    price-per-unit: 16
+  STRIPPED_BIRCH_LOG:
+    price-per-unit: 16
+  STRIPPED_JUNGLE_LOG:
+    price-per-unit: 16
+  STRIPPED_ACACIA_LOG:
+    price-per-unit: 16
+  STRIPPED_DARK_OAK_LOG:
+    price-per-unit: 16
+  STRIPPED_CRIMSON_STEM:
+    price-per-unit: 16
+  STRIPPED_WARPED_STEM:
+    price-per-unit: 16
+  OAK_WOOD:
+    price-per-unit: 8
+  BIRCH_WOOD:
+    price-per-unit: 8
+  JUNGLE_WOOD:
+    price-per-unit: 8
+  ACACIA_WOOD:
+    price-per-unit: 8
+  DARK_OAK_WOOD:
+    price-per-unit: 8
+  CRIMSON_HYPHAE:
+    price-per-unit: 8
+  WARPED_HYPHAE:
+    price-per-unit: 8
+  STRIPPED_OAK_WOOD:
+    price-per-unit: 16
+  STRIPPED_SPRUCE_WOOD:
+    price-per-unit: 16
+  STRIPPED_BIRCH_WOOD:
+    price-per-unit: 16
+  STRIPPED_JUNGLE_WOOD:
+    price-per-unit: 16
+  STRIPPED_ACACIA_WOOD:
+    price-per-unit: 16
+  STRIPPED_DARK_OAK_WOOD:
+    price-per-unit: 16
+  STRIPPED_CRIMSON_HYPHAE:
+    price-per-unit: 16
+  STRIPPED_WARPED_HYPHAE:
+    price-per-unit: 16
+  OAK_LEAVES:
+    price-per-unit: 2
+  SPRUCE_LEAVES:
+    price-per-unit: 2
+  BIRCH_LEAVES:
+    price-per-unit: 2
+  JUNGLE_LEAVES:
+    price-per-unit: 2
+  ACACIA_LEAVES:
+    price-per-unit: 2
+  DARK_OAK_LEAVES:
+    price-per-unit: 2
+  NETHER_WART_BLOCK:
+    price-per-unit: 14
+  WARPED_WART_BLOCK:
+    price-per-unit: 4
+  GRASS_BLOCK:
+    price-per-unit: 4
+  FERN:
+    price-per-unit: 1
+  DEAD_BUSH:
+    price-per-unit: 8
+  SEAGRASS:
+    price-per-unit: 2
+  DANDELION:
+    price-per-unit: 1
+  POPPY:
+    price-per-unit: 1
+  BLUE_ORCHID:
+    price-per-unit: 1
+  PINK_PETALS:
+    price-per-unit: 4
+  ALLIUM:
+    price-per-unit: 1
+  AZURE_BLUET:
+    price-per-unit: 1
+  RED_TULIP:
+    price-per-unit: 1
+  ORANGE_TULIP:
+    price-per-unit: 1
+  WHITE_TULIP:
+    price-per-unit: 1
+  PINK_TULIP:
+    price-per-unit: 1
+  OXEYE_DAISY:
+    price-per-unit: 1
+  CORNFLOWER:
+    price-per-unit: 1
+  AZALEA_LEAVES:
+    price-per-unit: 2
+  FLOWERING_AZALEA_LEAVES:
+    price-per-unit: 3.3
+  CHERRY_LEAVES:
+    price-per-unit: 4
+  MANGROVE_LEAVES:
+    price-per-unit: 4
+  LILY_OF_THE_VALLEY:
+    price-per-unit: 1
+  WITHER_ROSE:
+    price-per-unit: 25
+  SUNFLOWER:
+    price-per-unit: 1
+  LILAC:
+    price-per-unit: 1
+  ROSE_BUSH:
+    price-per-unit: 1
+  PEONY:
+    price-per-unit: 1
+  MANGROVE_PROPAGULE:
+    price-per-unit: 4
+  GOAT_HORN:
+    price-per-unit: 150
+  FROGSPAWN:
+    price-per-unit: 10
+  OCHRE_FROGLIGHT:
+    price-per-unit: 3
+  PEARLESCENT_FROGLIGHT:
+    price-per-unit: 3
+  VERDANT_FROGLIGHT:
+    price-per-unit: 3
+  BLACK_DYE:
+    price-per-unit: 30
+  BLUE_DYE:
+    price-per-unit: 1
+  BROWN_DYE:
+    price-per-unit: 1
+  LIGHT_BLUE_DYE:
+    price-per-unit: 1
+  GRAY_DYE:
+    price-per-unit: 1
+  CYAN_DYE:
+    price-per-unit: 1
+  GREEN_DYE:
+    price-per-unit: 1
+  LIGHT_GRAY_DYE:
+    price-per-unit: 1
+  YELLOW_DYE:
+    price-per-unit: 1
+  WHITE_DYE:
+    price-per-unit: 1
+  RED_DYE:
+    price-per-unit: 1
+  PURPLE_DYE:
+    price-per-unit: 1
+  PINK_DYE:
+    price-per-unit: 1
+  ORANGE_DYE:
+    price-per-unit: 1
+  MAGENTA_DYE:
+    price-per-unit: 1
+  LIME_DYE:
+    price-per-unit: 1
+  LARGE_FERN:
+    price-per-unit: 2
+  SPORE_BLOSSOM:
+    price-per-unit: 1
+  BRAIN_CORAL:
+    price-per-unit: 8
+  BUBBLE_CORAL:
+    price-per-unit: 8
+  FIRE_CORAL:
+    price-per-unit: 8
+  HORN_CORAL:
+    price-per-unit: 8
+  TUBE_CORAL:
+    price-per-unit: 8
+  BRAIN_CORAL_FAN:
+    price-per-unit: 8
+  BUBBLE_CORAL_FAN:
+    price-per-unit: 8
+  FIRE_CORAL_FAN:
+    price-per-unit: 8
+  HORN_CORAL_FAN:
+    price-per-unit: 8
+  TUBE_CORAL_FAN:
+    price-per-unit: 8
+  DEAD_BRAIN_CORAL:
+    price-per-unit: 8
+  DEAD_BUBBLE_CORAL:
+    price-per-unit: 8
+  DEAD_FIRE_CORAL:
+    price-per-unit: 8
+  DEAD_HORN_CORAL:
+    price-per-unit: 8
+  DEAD_TUBE_CORAL:
+    price-per-unit: 8
+  DEAD_BRAIN_CORAL_FAN:
+    price-per-unit: 8
+  DEAD_BUBBLE_CORAL_FAN:
+    price-per-unit: 8
+  DEAD_FIRE_CORAL_FAN:
+    price-per-unit: 8
+  DEAD_HORN_CORAL_FAN:
+    price-per-unit: 8
+  DEAD_TUBE_CORAL_FAN:
+    price-per-unit: 8
+  SEA_LANTERN:
+    price-per-unit: 110
+  SHROOMLIGHT:
+    price-per-unit: 4
+  HONEYCOMB_BLOCK:
+    price-per-unit: 20
+  CHORUS_PLANT:
+    price-per-unit: 3
+  CHORUS_FRUIT:
+    price-per-unit: 4
+  CHORUS_FLOWER:
+    price-per-unit: 3

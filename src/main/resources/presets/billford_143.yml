@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 14
+  item-2:
+    material: IRON_INGOT
+    amount: 28
+trade-item:
+  material: CHEST_MINECART

@@ -1,0 +1,41 @@
+# The amount of spawners that can be in each spawner.
+max-spawners-per-stack: 100000
+
+activation-distance: 25
+
+can-spawner-blow-up: false
+
+use-donutsell: true
+
+use-holograms: false
+hologram-distance: 15
+
+silktouch-needed: true
+# silktouch permisson: donutspawners.silktouch
+use-silktouch-permissions: false
+
+# Set this to true if you don't want anyone to be able to break each other spawners (Mostly for greif prevention)
+ownership-enabled: false
+
+# Set this option to false if you DONT want spawners to become plugin spawners in dungeons.
+convert-natural-spawners: true
+
+messages:
+  no-silk: "&cYou cannot break this spawner without silktouch!"
+  creative-confirm: "&eDestroy the spawner again to confirm this was not a mistake!"
+  sell-actionbar: "&#38f616+$%amount%"
+  sell-chat: "&#38f616+$%amount%"
+  xp-actionbar: "&#80ee0b+%xp% XP"
+  add-spawner-actionbar: "&#ee340bYou just added another spawner! There are now %total% spawners in the stack."
+  inventory-full: "&cYour inventory is full!"
+  not-owner: "&cYou do not own this spawner!"
+  storage-in-use: "&cSomeone is already using this spawner’s storage."
+  stack-limit: "&cThis spawner stack is at the limit (&f%max%&c)."
+  stack-limit-partial: "&eOnly &f%added%&e could be added (limit &f%max%&e)."
+
+sounds:
+  silktouch-needed: "ENTITY_VILLAGER_NO"
+  page-switch: "ITEM_BOOK_PAGE_TURN"
+  button-click: "UI_BUTTON_CLICK"
+  inventory-full: "ENTITY_VILLAGER_NO"
+  limit-reached: "ENTITY_VILLAGER_NO"

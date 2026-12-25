@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────────────────────────
+#  OgDonutCore  |  Economy Configuration
+#  Supports &color codes AND #RRGGBB hex codes everywhere.
+# ─────────────────────────────────────────────────────────────────
+
+economy:
+  # Maximum balance any player can hold. Set to -1 for no limit.
+  max-balance: 1000000000000.0   # 1 trillion
+
+  # How many decimal places to store (Vault usually handles this).
+  decimal-places: 2
+
+  # Currency symbol/name shown in messages.
+  currency-symbol: "$"
+  currency-name: "Dollars"
+  currency-name-plural: "Dollars"
+
+# ─── Message Templates ───────────────────────────────────────────
+# Use %player%, %target%, %amount%, %balance%, %sender_balance%
+# Supports &codes and #RRGGBB hex.
+messages:
+  prefix: "#00CFFF&lDonut &8» &r"
+
+  balance-self:    "%prefix%#00E5FFYour balance: #FFD700%balance%#00E5FF."
+  balance-other:   "%prefix%#00E5FF%target%'s balance: #FFD700%balance%#00E5FF."
+
+  pay-sent:        "#00E5FFYou sent #FFD700%amount% #00E5FFto #5DE85D%target%#00E5FF."
+  pay-received:    "#5DE85D%sender% #00E5FFsent you #FFD700%amount%#00E5FF."
+
+  eco-give:        "%prefix%#5DE85DGave #FFD700%amount% #5DE85Dto #00E5FF%target%#5DE85D."
+  eco-take:        "%prefix%#FF5555Took #FFD700%amount% #FF5555from #00E5FF%target%#FF5555."
+  eco-set:         "%prefix%#FFD700Set #00E5FF%target%#FFD700's balance to #FFD700%amount%#FFD700."
+  eco-reset:       "%prefix%#FFD700Reset #00E5FF%target%#FFD700's balance to 0."
+
+  error-not-enough:     "%prefix%#FF5555You don't have enough funds."
+  error-invalid-amount: "%prefix%#FF5555Invalid amount. Use a number, 1k, 1m, or 1b."
+  error-max-balance:    "%prefix%#FF5555That would exceed the maximum balance of #FFD700%max%#FF5555."
+  error-player-offline: "%prefix%#FF5555No player found matching &e%input%#FF5555."
+  error-self-pay:       "%prefix%#FF5555You can't pay yourself."
+  error-no-permission:  "%prefix%#FF5555You don't have permission."
+  error-console-only:   "%prefix%#FF5555This command requires a player."

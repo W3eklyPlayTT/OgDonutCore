@@ -1,0 +1,27 @@
+Title: "ʙɪʟʟꜰᴏʀᴅ"
+Size: 54
+required-items-slots: [10, 11, 12, 19, 20, 21, 28, 29, 30]
+FillItem-Slot: [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 16, 17, 18, 22, 24, 26, 27, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53 ]
+
+Items:
+  trade-confirm-item:
+    material: HOPPER
+    displayName: "&8ᴛʀᴀᴅᴇ"
+    lore:
+      - "&fClick to confirm the trade"
+      - ""
+      - "&7(you need the items in your inventory)"
+    slot: 23
+  info-book:
+    material: BOOK
+    displayName: "&aBillford Trade"
+    slot: 49
+    lore:
+      - "%required_item%"
+      - "&7for"
+      - "%item%"
+  fill-item:
+    material: "BLACK_STAINED_GLASS_PANE"
+    displayName: " "
+    lore:
+      - ""

@@ -1,0 +1,24 @@
+Title: "&8ʀᴀɴᴅᴏᴍ ᴛᴇʟᴇᴘᴏʀᴛ"
+Size: 27
+items:
+  overworld:
+    slot: 11
+    world: overworld
+    material: GRASS_BLOCK
+    name: "&#00c1feᴏᴠᴇʀᴡᴏʀʟᴅ"
+    lore:
+      - "&#ffffffClick to randomly teleport"
+  nether:
+    slot: 13
+    world: nether
+    material: NETHERRACK
+    name: "&#00c1feɴᴇᴛʜᴇʀ"
+    lore:
+      - "&#ffffffClick to randomly teleport"
+  end:
+    slot: 15
+    world: world_the_end
+    material: END_STONE
+    name: "&#00c1feᴇɴᴅ"
+    lore:
+      - "&#ffffffClick to randomly teleport"

@@ -1,0 +1,37 @@
+prefix: "&#00c1feᴘᴏʀᴛᴀʟ &8» "
+settings:
+  # Prevents portal commands firing repeatedly if players rapidly re-enter.
+  cooldown-millis: 1000
+
+wand:
+  material: GOLDEN_AXE
+  name: "&#00c1fePortal Selection Wand"
+  lore:
+    - "&#b8b8b8Left click a block to set point 1"
+    - "&#b8b8b8Right click a block to set point 2"
+
+messages:
+  no-permission: "&#ff5555You don't have permission."
+  players-only: "&#ff5555This command requires a player."
+  reloaded: "&#55ff55Portals reloaded."
+  list: "&#b8b8b8Portals: &#ffffff{portals}"
+  list-empty: "&#b8b8b8No portals are configured."
+  wand-given: "&#55ff55Use left and right click on blocks to select the portal area."
+  invalid-name: "&#ff5555Portal names can use letters, numbers, _ and - (up to 32 characters)."
+  selection-required: "&#ff5555Select both corners with the portal wand first."
+  selection-world-mismatch: "&#ff5555Both points must be in the same world."
+  created: "&#55ff55Portal &#ffffff{portal} &#55ff55saved. Add commands with /portal addcommand {portal} <player|console> <command>."
+  invalid-executor: "&#ff5555Choose either player or console."
+  not-found: "&#ff5555That portal doesn't exist."
+  empty-command: "&#ff5555Enter a command to add."
+  command-added: "&#55ff55Added {executor} command #{number} to portal &#ffffff{portal}&#55ff55."
+  invalid-number: "&#ff5555That command number is invalid or doesn't exist."
+  command-removed: "&#55ff55Portal command removed."
+  removed: "&#55ff55Portal removed."
+  usage: "&#ffff55/portals <wand|afk|create <name>|addcommand <name> <player|console> <command>|removecommand <name> <player|console> <number>|remove <name>|list|reload>"
+  afk-created: "&#55ff55AFK region filled with End Portal blocks. Players will not be teleported to the End."
+  point-1: "&#55ff55Portal point 1 set to &#ffffff{location}."
+  point-2: "&#55ff55Portal point 2 set to &#ffffff{location}."
+
+# Portal data is written here by /portal create.
+portals: {}

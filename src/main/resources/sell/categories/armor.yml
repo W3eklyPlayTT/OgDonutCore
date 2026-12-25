@@ -1,0 +1,221 @@
+progress-icon:
+  display-name: '&#00f986ᴀʀᴍᴏʀ ᴀɴᴅ ᴛᴏᴏʟѕ'
+  material: NETHERITE_HELMET
+  amount: 1
+  lore:
+    - '&fSell armor and tools materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ᴀʀᴍᴏʀ ᴀɴᴅ ᴛᴏᴏʟѕ'
+  material: NETHERITE_HELMET
+  amount: 1
+  lore:
+    - '&fSell armor and tools materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 14
+progress-title: 'ᴀʀᴍᴏʀ ᴀɴᴅ ᴛᴏᴏʟѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  DIAMOND_SHOVEL:
+    price-per-unit: 38
+  TIPPED_ARROW:
+    price-per-unit: 10
+  DIAMOND_PICKAXE:
+    price-per-unit: 38
+  DIAMOND_AXE:
+    price-per-unit: 38
+  DIAMOND_HOE:
+    price-per-unit: 38
+  DIAMOND_SWORD:
+    price-per-unit: 38
+  DIAMOND_HELMET:
+    price-per-unit: 33
+  DIAMOND_CHESTPLATE:
+    price-per-unit: 44
+  DIAMOND_LEGGINGS:
+    price-per-unit: 38
+  DIAMOND_BOOTS:
+    price-per-unit: 27
+  CHAINMAIL_HELMET:
+    price-per-unit: 15
+  CHAINMAIL_CHESTPLATE:
+    price-per-unit: 22
+  CHAINMAIL_LEGGINGS:
+    price-per-unit: 22
+  CHAINMAIL_BOOTS:
+    price-per-unit: 16
+  LEATHER_HORSE_ARMOR:
+    price-per-unit: 11
+  IRON_HORSE_ARMOR:
+    price-per-unit: 110
+  GOLDEN_HORSE_ARMOR:
+    price-per-unit: 330
+  DIAMOND_HORSE_ARMOR:
+    price-per-unit: 550
+  IRON_SHOVEL:
+    price-per-unit: 5
+  IRON_PICKAXE:
+    price-per-unit: 5
+  IRON_AXE:
+    price-per-unit: 5
+  IRON_HOE:
+    price-per-unit: 11
+  IRON_SWORD:
+    price-per-unit: 11
+  IRON_HELMET:
+    price-per-unit: 27
+  IRON_CHESTPLATE:
+    price-per-unit: 38
+  IRON_LEGGINGS:
+    price-per-unit: 33
+  IRON_BOOTS:
+    price-per-unit: 22
+  NETHERITE_SHOVEL:
+    price-per-unit: 110
+  NETHERITE_PICKAXE:
+    price-per-unit: 330
+  NETHERITE_AXE:
+    price-per-unit: 330
+  NETHERITE_HOE:
+    price-per-unit: 330
+  NETHERITE_SWORD:
+    price-per-unit: 200
+  NETHERITE_HELMET:
+    price-per-unit: 1100
+  NETHERITE_CHESTPLATE:
+    price-per-unit: 1100
+  NETHERITE_LEGGINGS:
+    price-per-unit: 1100
+  NETHERITE_BOOTS:
+    price-per-unit: 1100
+  GOLDEN_SHOVEL:
+    price-per-unit: 5
+  GOLDEN_PICKAXE:
+    price-per-unit: 15
+  GOLDEN_AXE:
+    price-per-unit: 15
+  GOLDEN_SWORD:
+    price-per-unit: 10
+  GOLDEN_HOE:
+    price-per-unit: 5
+  GOLDEN_HELMET:
+    price-per-unit: 30
+  GOLDEN_CHESTPLATE:
+    price-per-unit: 48
+  GOLDEN_LEGGINGS:
+    price-per-unit: 42
+  GOLDEN_BOOTS:
+    price-per-unit: 24
+  BOW:
+    price-per-unit: 5
+  CROSSBOW:
+    price-per-unit: 10
+  FISHING_ROD:
+    price-per-unit: 8
+  LEAD:
+    price-per-unit: 5
+  COMPASS:
+    price-per-unit: 30
+  RECOVERY_COMPASS:
+    price-per-unit: 50
+  SHEARS:
+    price-per-unit: 4
+  BRUSH:
+    price-per-unit: 3
+  FLINT_AND_STEEL:
+    price-per-unit: 6
+  ELYTRA:
+    price-per-unit: 30000
+  FIREWORK_ROCKET:
+    price-per-unit: 5
+  CLOCK:
+    price-per-unit: 25
+  SPYGLASS:
+    price-per-unit: 50
+  WOODEN_SHOVEL:
+    price-per-unit: 10
+  WOODEN_PICKAXE:
+    price-per-unit: 4
+  WOODEN_AXE:
+    price-per-unit: 4
+  WOODEN_HOE:
+    price-per-unit: 4
+  WOODEN_SWORD:
+    price-per-unit: 4
+  STONE_SHOVEL:
+    price-per-unit: 8
+  STONE_PICKAXE:
+    price-per-unit: 8
+  STONE_AXE:
+    price-per-unit: 8
+  STONE_HOE:
+    price-per-unit: 8
+  STONE_SWORD:
+    price-per-unit: 8
+  LEATHER_BOOTS:
+    price-per-unit: 8
+  LEATHER_LEGGINGS:
+    price-per-unit: 8
+  LEATHER_CHESTPLATE:
+    price-per-unit: 8
+  LEATHER_HELMET:
+    price-per-unit: 12
+  TURTLE_HELMET:
+    price-per-unit: 100
+  TRIDENT:
+    price-per-unit: 10000
+  ARMOR_STAND:
+    price-per-unit: 20
+  BUCKET:
+    price-per-unit: 15
+  MILK_BUCKET:
+    price-per-unit: 60
+  POWDER_SNOW_BUCKET:
+    price-per-unit: 5
+  LAVA_BUCKET:
+    price-per-unit: 60
+  WATER_BUCKET:
+    price-per-unit: 50
+  SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  DUNE_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  EYE_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  HOST_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  RAISER_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  RIB_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  TIDE_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  VEX_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  WARD_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  WILD_ARMOR_TRIM_SMITHING_TEMPLATE:
+    price-per-unit: 270
+  NETHERITE_UPGRADE_SMITHING_TEMPLATE:
+    price-per-unit: 270

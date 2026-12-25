@@ -1,0 +1,38 @@
+Title: '&8ᴄᴏɴғɪʀᴍ ᴛᴘᴀ ʀᴇᴏ̨ᴜᴇsᴛ'
+Size: 27
+
+icons:
+  cancel-icon:
+    slot: 10
+    material: RED_STAINED_GLASS_PANE
+    display-name: '&4ᴄᴀɴᴄᴇʟ'
+    lore:
+      - '&7Click to cancel the teleport'
+
+  location-icon:
+    slot: 12
+    material: GRASS_BLOCK
+    display-name: '&aʟᴏᴄᴀᴛɪᴏɴ'
+    lore:
+      - '&7%world%'
+
+  player-icon:
+    slot: 13
+    material: PLAYER_HEAD
+    display-name: '&aᴘʟᴀʏᴇʀ'
+    lore:
+      - '&7%player%'
+
+  confirm-icon:
+    slot: 16
+    material: LIME_STAINED_GLASS_PANE
+    display-name: '&aᴄᴏɴғɪʀᴍ'
+    lore:
+      - '&7Click to accept %player% tpa request'
+
+  fly-icon:
+    slot: 14
+    material: FEATHER
+    display-name: '&aɪs ғʟʏɪɴɢ'
+    lore:
+      - '&7%is_flying%'

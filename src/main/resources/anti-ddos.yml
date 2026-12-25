@@ -1,0 +1,12 @@
+commands:
+  enabled: true
+  burst: 8
+  refill-per-second: 4.0
+  bypass-permission: ogdonutcore.antiddos.bypass
+login:
+  # Leave disabled when the server is behind a proxy; all users may share its IP.
+  enabled: false
+  attempts-per-window: 20
+  window-seconds: 10
+  block-seconds: 30
+  bypass-ips: []

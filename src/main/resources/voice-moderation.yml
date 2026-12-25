@@ -1,0 +1,12 @@
+enabled: true
+# Install whisper.cpp locally and place its English model at the configured path.
+# Audio is processed in short temporary WAV files, then those files are deleted.
+whisper:
+  executable: whisper-cli
+  model: plugins/OgDonutCore/models/ggml-base.en.bin
+  chunk-seconds: 4
+  sample-rate: 48000
+  timeout-seconds: 20
+staff-permission: ogdonutcore.voice.alert
+notice: '&eVoice moderation is active. Short voice-chat chunks are transcribed locally for prohibited speech detection; temporary audio is deleted after processing.'
+staff-alert: '&c[Voice Mod] &fA prohibited racial slur may have been spoken by &e%player%&f. Please review it manually.'

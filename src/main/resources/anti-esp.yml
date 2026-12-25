@@ -1,0 +1,70 @@
+enabled: true
+# Players at Y=1 or above receive decoys for protected blocks below Y=1.
+# Players who travel below Y=1 receive the real block states.
+hide-below-y: 1
+bypass-permission: ogdonutcore.antiesp.bypass
+
+# Decoys are restricted in code to stone and deepslate so players never see fake ore/container blocks.
+disguise-blocks:
+  - stone
+  - deepslate
+
+protected-blocks:
+  - diamond_ore
+  - deepslate_diamond_ore
+  - iron_ore
+  - deepslate_iron_ore
+  - gold_ore
+  - deepslate_gold_ore
+  - coal_ore
+  - deepslate_coal_ore
+  - copper_ore
+  - deepslate_copper_ore
+  - emerald_ore
+  - deepslate_emerald_ore
+  - lapis_ore
+  - deepslate_lapis_ore
+  - redstone_ore
+  - deepslate_redstone_ore
+  - nether_gold_ore
+  - nether_quartz_ore
+  - ancient_debris
+  - raw_iron_block
+  - raw_copper_block
+  - raw_gold_block
+  - chest
+  - trapped_chest
+  - ender_chest
+  - barrel
+  - hopper
+  - dispenser
+  - dropper
+  - furnace
+  - blast_furnace
+  - smoker
+  - brewing_stand
+  - spawner
+  - trial_spawner
+  - vault
+  - shulker_box
+  - white_shulker_box
+  - orange_shulker_box
+  - magenta_shulker_box
+  - light_blue_shulker_box
+  - yellow_shulker_box
+  - lime_shulker_box
+  - pink_shulker_box
+  - gray_shulker_box
+  - light_gray_shulker_box
+  - cyan_shulker_box
+  - purple_shulker_box
+  - blue_shulker_box
+  - brown_shulker_box
+  - green_shulker_box
+  - red_shulker_box
+  - black_shulker_box
+
+flags:
+  enabled: false
+  console: true
+  staff-chat: true

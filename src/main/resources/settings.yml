@@ -1,0 +1,257 @@
+# Player preferences shown in /settings. Each toggle is saved per player in SettingsData.yml.
+# When updating an existing server config, new defaults are added without replacing custom values.
+rows: 4
+
+gui-title: "&8sᴇᴛᴛɪɴɢs"
+
+border-material: AIR
+# Plugin Messages
+
+messages:
+  toggle-on:  "&r%setting% &7» &aEnabled"
+  toggle-off: "&r%setting% &7» &cDisabled"
+  reload-message: "Plugin Reloaded" # Colour Already Done Here ( GREEN )
+
+toggles:
+  public_chat:
+    slot: 0
+    material: OAK_SIGN
+    name: "&#08FB7Bᴘᴜʙʟɪᴄ ᴄʜᴀᴛ"
+    description: "Toggle public chat."
+    default: true
+    command-on: "togglechat %player% on"
+    command-off: "togglechat %player% off"
+
+  private_messages:
+    slot: 1
+    material: DARK_OAK_SIGN
+    name: "&#08FB7Bᴘʀɪᴠᴀᴛᴇ ᴍᴇssᴀɢᴇs"
+    description: "Toggle private messages."
+    default: true
+    command-on: "msgtoggle %player% on"
+    command-off: "msgtoggle %player% off"
+
+  chat_server_messages:
+    slot: 2
+    material: WARPED_SIGN
+    name: "&#08FB7Bᴄʜᴀᴛ sᴇʀᴠᴇʀ ᴍᴇssᴀɢᴇs"
+    description: "Toggle chat server messages."
+    default: true
+    command-on: "settingsapply chat_server_messages %player% on"
+    command-off: "settingsapply chat_server_messages %player% off"
+
+  hotbar_server_messages:
+    slot: 3
+    material: CRIMSON_SIGN
+    name: "&#08FB7Bʜᴏᴛʙᴀʀ sᴇʀᴠᴇʀ ᴍᴇssᴀɢᴇs"
+    description: "Toggle hotbar server messages."
+    default: true
+    command-on: "settingsapply hotbar_server_messages %player% on"
+    command-off: "settingsapply hotbar_server_messages %player% off"
+
+  pay_alerts:
+    slot: 4
+    material: CHERRY_SIGN
+    name: "&#08FB7Bᴘᴀʏ ᴀʟᴇʀᴛs"
+    description: "Toggle pay alerts."
+    default: true
+    command-on: "settingsapply pay_alerts %player% on"
+    command-off: "settingsapply pay_alerts %player% off"
+
+  bounty_alerts:
+    slot: 5
+    material: BAMBOO_SIGN
+    name: "&#08FB7Bʙᴏᴜɴᴛʏ ᴀʟᴇʀᴛs"
+    description: "Toggle bounty alerts."
+    default: true
+    command-on: "bountytoggle"
+    command-off: "bountytoggle"
+
+  auction_alerts:
+    slot: 6
+    material: ACACIA_SIGN
+    name: "&#08FB7Bᴀᴜᴄᴛɪᴏɴ ᴀʟᴇʀᴛs"
+    description: "Toggle auction alerts."
+    default: true
+    command-on: "auctiontoggle"
+    command-off: "auctiontoggle"
+
+  fast_crystals:
+    slot: 9
+    material: END_CRYSTAL
+    name: "&#08FB7Bғᴀsᴛ ᴄʀʏsᴛᴀʟs"
+    description: "Toggle fast crystals."
+    default: false
+    command-on: "fastercrystals"
+    command-off: "fastercrystals"
+
+  totem_particles:
+    slot: 10
+    material: TOTEM_OF_UNDYING
+    name: "&#08FB7Bᴛᴏᴛᴇᴍ ᴘᴀʀᴛɪᴄʟᴇs"
+    description: "Hide or show totem particles for you. Requires PacketEvents."
+    default: true
+    command-on: "settingsapply totem_particles %player% on"
+    command-off: "settingsapply totem_particles %player% off"
+
+  explosion_particles:
+    slot: 11
+    material: TNT
+    name: "&#08FB7Bᴇxᴘʟᴏsɪᴏɴ ᴘᴀʀᴛɪᴄʟᴇs"
+    description: "Hide or show explosion particles for you. Requires PacketEvents."
+    default: true
+    command-on: "settingsapply explosion_particles %player% on"
+    command-off: "settingsapply explosion_particles %player% off"
+
+  explosion_sounds:
+    slot: 12
+    material: GOAT_HORN
+    name: "&#08FB7Bᴇxᴘʟᴏsɪᴏɴ sᴏᴜɴᴅs"
+    description: "Hide or show explosion sounds for you. Requires PacketEvents."
+    default: true
+    command-on: "settingsapply explosion_sounds %player% on"
+    command-off: "settingsapply explosion_sounds %player% off"
+
+  quick_auction_buy:
+    slot: 13
+    material: GOLD_INGOT
+    name: "&#08FB7Bǫᴜɪᴄᴋ ᴀᴜᴄᴛɪᴏɴ ʙᴜʏ"
+    description: "Toggle quick auction buy."
+    default: false
+    command-on: "quickbuy"
+    command-off: "quickbuy"
+
+  chainmail_on_respawn:
+    slot: 14
+    material: CHAINMAIL_HELMET
+    name: "&#08FB7Bᴄʜᴀɪɴᴍᴀɪʟ ᴏɴ ʀᴇsᴘᴀᴡɴ"
+    description: "Toggle chainmail on respawn."
+    default: true
+    command-on: "settingsapply chainmail_on_respawn %player% on"
+    command-off: "settingsapply chainmail_on_respawn %player% off"
+
+  disable_mob_spawns:
+    slot: 15
+    material: ZOMBIE_HEAD
+    name: "&#08FB7Bᴅɪsᴀʙʟᴇ ᴍᴏʙ sᴘᴀᴡɴs"
+    description: "Toggle mob spawns."
+    default: true
+    command-on: "settingsapply disable_mob_spawns %player% on"
+    command-off: "settingsapply disable_mob_spawns %player% off"
+
+  player_visibility:
+    slot: 18
+    material: PLAYER_HEAD
+    name: "&#08FB7Bᴘʟᴀʏᴇʀ ᴠɪsɪʙɪʟɪᴛʏ"
+    description: "Toggle player visibility."
+    default: true
+    command-on: "settingsapply player_visibility %player% on"
+    command-off: "settingsapply player_visibility %player% off"
+
+  scoreboard:
+    slot: 19
+    material: NAME_TAG
+    name: "&#08FB7Bsᴄᴏʀᴇʙᴏᴀʀᴅ"
+    description: "Toggle the scoreboard."
+    default: true
+    command-on: "settingsapply scoreboard %player% on"
+    command-off: "settingsapply scoreboard %player% off"
+
+  tpa_confirm_menu:
+    slot: 20
+    material: FEATHER
+    name: "&#08FB7Bᴛᴘᴀ ᴄᴏɴғɪʀᴍ ᴍᴇɴᴜ"
+    description: "Toggle TPA confirm menu."
+    default: false
+    command-on: "tpatogglegui %player% on"
+    command-off: "tpatogglegui %player% off"
+
+  sounds_notifications:
+    slot: 21
+    material: NOTE_BLOCK
+    name: "&#08FB7Bsᴏᴜɴᴅs ɴᴏᴛɪғɪᴄᴀᴛɪᴏɴs"
+    description: "Toggle sound notifications."
+    default: true
+    command-on: "settingsapply sounds_notifications %player% on"
+    command-off: "settingsapply sounds_notifications %player% off"
+
+  order_notifications:
+    slot: 22
+    material: MAP
+    name: "&#08FB7Bᴏʀᴅᴇʀ ɴᴏᴛɪғɪᴄᴀᴛɪᴏɴs"
+    description: "Toggle order notifications."
+    default: true
+    command-on: "ordertoggle"
+    command-off: "ordertoggle"
+
+  duels_requests:
+    slot: 23
+    material: DIAMOND_SWORD
+    name: "&#08FB7Bᴅᴜᴇʟs ʀᴇǫᴜᴇsᴛs"
+    description: "Toggle duel requests."
+    default: true
+    command-on: "duelstoggle"
+    command-off: "duelstoggle"
+
+  tpa_requests:
+    slot: 27
+    material: ENDER_PEARL
+    name: "&#08FB7Bᴛᴘᴀ ʀᴇǫᴜᴇsᴛs"
+    description: "Toggle TPA requests."
+    default: true
+    command-on: "tpatoggle %player% on"
+    command-off: "tpatoggle %player% off"
+
+  tpa_here_requests:
+    slot: 28
+    material: ENDER_EYE
+    name: "&#08FB7Bᴛᴘᴀ ʜᴇʀᴇ ʀᴇǫᴜᴇsᴛs"
+    description: "Toggle TPA here requests."
+    default: true
+    command-on: "tpaheretoggle %player% on"
+    command-off: "tpaheretoggle %player% off"
+
+  team_invites:
+    slot: 29
+    material: SHIELD
+    name: "&#08FB7Bᴛᴇᴀᴍ ɪɴᴠɪᴛᴇs"
+    description: "Toggle team invites."
+    default: true
+    command-on: "settingsapply team_invites %player% on"
+    command-off: "settingsapply team_invites %player% off"
+
+  payments:
+    slot: 30
+    material: EMERALD
+    name: "&#08FB7Bᴘᴀʏᴍᴇɴᴛs"
+    description: "Toggle payments."
+    default: true
+    command-on: "settingsapply payments %player% on"
+    command-off: "settingsapply payments %player% off"
+
+  team_chat:
+    slot: 31
+    material: BELL
+    name: "&#08FB7Bᴛᴇᴀᴍ ᴄʜᴀᴛ"
+    description: "Toggle team chat."
+    default: true
+    command-on: "settingsapply team_chat %player% on"
+    command-off: "settingsapply team_chat %player% off"
+
+  worth_display:
+    slot: 32
+    material: LIME_CANDLE
+    name: "&#08FB7Bᴡᴏʀᴛʜ ᴅɪsᴘʟᴀʏ"
+    description: "Toggle worth display."
+    default: true
+    command-on: "settingsapply worth_display %player% on"
+    command-off: "settingsapply worth_display %player% off"
+
+  after_duel_songs:
+    slot: 33
+    material: JUKEBOX
+    name: "&#08FB7Bᴀғᴛᴇʀ ᴅᴜᴇʟ sᴏɴɢs"
+    description: "Toggle after duel songs."
+    default: true
+    command-on: "duelsongtoggle"
+    command-off: "duelsongtoggle"

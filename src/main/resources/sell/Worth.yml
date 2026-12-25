@@ -1,0 +1,35 @@
+Title: "&8ɪᴛᴇᴍ ᴘʀɪᴄᴇѕ &8(Page: &8%page%&8)"
+Size: 54
+Navigation:
+  Prev-Page:
+    slot: 45
+    material: "ARROW"
+    displayName: '&#00f986ʙᴀᴄᴋ'
+    lore:
+      - '&fClick to go to the previous page'
+  Next-Page:
+    slot: 53
+    material: "ARROW"
+    displayName: '&#00f986ɴᴇхᴛ'
+    lore:
+      - '&fClick to go to the next page'
+WorthLore: "&fDefault worth: &#00f986$%unit_price%"
+
+Items:
+  Sort:
+    slot: 48
+    material: "CAULDRON"
+    displayName: "&#00f986ѕᴏʀᴛ"
+    #do not add lore or it will break !
+  Filter:
+    slot: 50
+    material: "HOPPER"
+    displayName: "&#00f986ꜰɪʟᴛᴇʀ"
+    #do not add lore or it will break !
+
+  Refresh:
+    slot: 49
+    material: "ANVIL"
+    displayName: "&#00f986Refresh"
+    lore:
+      - "&fClick to reload the item list."

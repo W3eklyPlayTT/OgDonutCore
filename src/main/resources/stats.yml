@@ -1,0 +1,24 @@
+# Stats Module Configuration
+# PlaceholderAPI examples: %odc_stats_kills%, %odc_stats_deaths%,
+# %odc_stats_blocks_broken%, %odc_stats_blocks_placed%, %odc_stats_mob_kills%,
+# %odc_stats_play_time%, %odc_stats_money%, %odc_stats_shards_value%.
+# The same placeholders also work with the %donutcore_...% prefix.
+
+# Auto-save interval in ticks (20 ticks = 1 second)
+# Default: 6000 (5 minutes)
+auto-save-interval: 36000
+
+# Enable/disable specific stat tracking
+tracking:
+  kills: true
+  deaths: true
+  blocks-broken: true
+  blocks-placed: true
+  mob-kills: true
+  play-time: true
+  items-crafted: true
+  jumps: true
+  chat-messages: true
+  money-spent: true
+  money-made: true
+  sells-made: true

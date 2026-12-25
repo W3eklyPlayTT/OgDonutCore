@@ -1,0 +1,73 @@
+Title: "&8%player% ѕᴛᴀᴛѕ"
+Size: 36
+
+Items:
+  money:
+    slot: 10
+    material: EMERALD
+    display-name: "&#6BF18Dᴍᴏɴᴇʏ"
+    lore:
+      - "&7%money%"
+
+  shards:
+    slot: 11
+    material: AMETHYST_SHARD
+    display-name: "&#6BF18Dѕʜᴀʀᴅѕ"
+    lore:
+      - "&7%shards_value%"
+
+  kills:
+    slot: 12
+    material: DIAMOND_SWORD
+    display-name: "&#6BF18Dᴋɪʟʟѕ"
+    lore:
+      - "&7%kills%"
+
+  deaths:
+    slot: 13
+    material: SKELETON_SKULL
+    display-name: "&#6BF18Dᴅᴇᴀᴛʜѕ"
+    lore:
+      - "&7%deaths%"
+
+  playtime:
+    slot: 14
+    material: CLOCK
+    display-name: "&#6BF18Dᴘʟᴀʏᴛɪᴍᴇ"
+    lore:
+      - "&7%play_time%"
+
+  blocks-placed:
+    slot: 15
+    material: STONE
+    display-name: "&#6BF18Dʙʟᴏᴄᴋѕ ᴘʟᴀᴄᴇᴅ"
+    lore:
+      - "&7%blocks_placed%"
+
+  blocks-broken:
+    slot: 16
+    material: COBBLESTONE
+    display-name: "&#6BF18Dʙʟᴏᴄᴋѕ ʙʀᴏᴋᴇɴ"
+    lore:
+      - "&7%blocks_broken%"
+
+  mobs-killed:
+    slot: 19
+    material: ZOMBIE_HEAD
+    display-name: "&#6BF18Dᴍᴏʙѕ ᴋɪʟʟᴇᴅ"
+    lore:
+      - "&7%mob_kills%"
+
+  money-spent:
+    slot: 20
+    material: GOLD_NUGGET
+    display-name: "&#6BF18Dᴍᴏɴᴇʏ ѕᴘᴇɴᴛ ᴏɴ ѕʜᴏᴘ"
+    lore:
+      - "&7%money_spent%"
+
+  money-made:
+    slot: 21
+    material: IRON_NUGGET
+    display-name: "&#6BF18Dᴍᴏɴᴇʏ ᴍᴀᴅᴇ ᴏɴ /ѕᴇʟʟ"
+    lore:
+      - "&7%money_made%"

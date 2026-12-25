@@ -1,0 +1,411 @@
+Spawners:
+
+  skeleton:
+    spawner-name: "SKELETON"
+    title: "%amount% ѕᴋᴇʟᴇᴛᴏɴ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Skeleton Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Skeleton spawner."
+
+    gui-icon:
+      material: SKELETON_SKULL
+      name: "&7%amount% Skeleton Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+
+    item:
+      layout:
+        - BONE
+        - ARROW
+      drops:
+        BONE: 2
+        ARROW: 1
+      prices:
+        BONE: 5
+        ARROW: 2
+
+    hologram:
+      lines:
+        - "&7%amount% &fSkeleton spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+  zombie:
+    spawner-name: "ZOMBIE"
+    title: "%amount% ᴢᴏᴍʙɪᴇ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Zombie Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Zombie spawner."
+
+    gui-icon:
+      material: ZOMBIE_HEAD
+      name: "&7%amount% Zombie Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - ROTTEN_FLESH
+      drops:
+        ROTTEN_FLESH: 1
+      prices:
+        ROTTEN_FLESH: 3
+
+    hologram:
+      lines:
+        - "&7%amount% &fZombie spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+  spider:
+    spawner-name: "SPIDER"
+    title: "%amount% ѕᴘɪᴅᴇʀ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Spider Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Spider spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWVjNTU3NDYwM2YzMDQ4ZjIxYWQ1YTNjOTRkOTcxMTU3MDYwMTFmZTZiYTY3NzgxMDkxYjhhOWFjMTBhZjU0ZiJ9fX0="
+      name: "&7%amount% Spider Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - STRING
+      drops:
+        STRING: 1
+      prices:
+        STRING: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fSpider spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount/%max-item-amount%"
+      offset: 1.2
+
+
+  creeper:
+    spawner-name: "CREEPER"
+    title: "%amount% ᴄʀᴇᴇᴘᴇʀ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Creeper Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Creeper spawner."
+
+    gui-icon:
+      material: CREEPER_HEAD
+      name: "&7%amount% Creeper Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - GUNPOWDER
+      drops:
+        GUNPOWDER: 1
+      prices:
+        GUNPOWDER: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fCreeper spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  cow:
+    spawner-name: "COW"
+    title: "%amount% ᴄᴏᴡ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Cow Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Cow spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGY4Y2UzOTE1YTIxMTY4ZDgzOTQyMTQ1NTJjZGI1NjUyZTg1NWU5ZTM4MjAwMWQ1OTY5NzJmZTNjMDA5ZWE3ZCJ9fX0="
+      name: "&7%amount% Cow Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - BEEF
+      drops:
+        BEEF: 1
+      prices:
+        BEEF: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fCow spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  sheep:
+    spawner-name: "SHEEP"
+    title: "%amount% ѕʜᴇᴇᴘ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Sheep Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Sheep spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODRlNWNkYjBlZGIzNjJjYjQ1NDU4NmQxZmQwZWJlOTcxNDIzZjAxNWIwYjFiZmM5NWY4ZDVhZjhhZmU3ZTgxMCJ9fX0="
+      name: "&7%amount% Sheep Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - MUTTON
+      drops:
+        MUTTON: 1
+      prices:
+        MUTTON: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fSheep spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  pig:
+    spawner-name: "PIG"
+    title: "%amount% ᴘɪɢ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Pig Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Pig spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjIxNjY4ZWY3Y2I3OWRkOWMyMmNlM2QxZjNmNGNiNmUyNTU5ODkzYjZkZjRhNDY5NTE0ZTY2N2MxNmFhNCJ9fX0="
+      name: "&7%amount% Pig Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - PORKCHOP
+      drops:
+        PORKCHOP: 1
+      prices:
+        PORKCHOP: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fPig spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  zombified_piglin:
+    spawner-name: "ZOMBIFIED_PIGLIN"
+    title: "%amount% ᴢᴏᴍʙɪꜰɪᴇᴅ ᴘɪɢʟɪɴ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Zombified Piglin Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Zombified Piglin spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjdkNjI5YThjYzNmZjUzNDNkNWU2YTdjMzE3YThhZGYwZTMxYjE5MDE4YWY3ZTY2ZWRlZGFlZDllZmZmMWQwNSJ9fX0="
+      name: "&7%amount% Zombified Piglin Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - ROTTEN_FLESH
+        - GOLD_NUGGET
+      drops:
+        ROTTEN_FLESH: 2
+        GOLD_NUGGET: 1
+      prices:
+        ROTTEN_FLESH: 0.5
+        GOLD_NUGGET: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fZombified Piglin spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  iron_golem:
+    spawner-name: "IRON_GOLEM"
+    title: "%amount% ɪʀᴏɴ ɢᴏʟᴇᴍ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Iron Golem Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7an Iron Golem spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGE2ZTA0MjljY2FhYmI2ZjVmMGM1ZDUxM2M3OTViZWQ2ZDgwZmNlNzJmNTdmNGJjM2E2MTZhZWUyM2UxMjU3MiJ9fX0="
+      name: "&7%amount% Iron Golem Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - IRON_INGOT
+        - POPPY
+      drops:
+        IRON_INGOT: 2
+        POPPY: 1
+      prices:
+        IRON_INGOT: 0.5
+        POPPY: 0.1
+
+    hologram:
+      lines:
+        - "&7%amount% &fIron Golem spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  blaze:
+    spawner-name: "BLAZE"
+    title: "%amount% ʙʟᴀᴢᴇ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Blaze Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Blaze spawner."
+
+    gui-icon:
+      material: PLAYER_HEAD
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjc4ZWYyZTRjZjJjNDFhMmQxNGJmZGU5Y2FmZjEwMjE5ZjViMWJmNWIzNWE0OWViNTFjNjQ2Nzg4MmNiNWYwIn19fQ=="
+      name: "&7%amount% Blaze Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - BLAZE_POWDER
+      drops:
+        BLAZE_POWDER: 2
+      prices:
+        BLAZE_POWDER: 0.5
+
+    hologram:
+      lines:
+        - "&7%amount% &fBlaze spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2
+
+
+  magma_cube:
+    spawner-name: "MAGMA_CUBE"
+    title: "%amount% ᴍᴀɢᴍᴀ ᴄᴜʙᴇ ѕᴘᴀᴡɴᴇʀѕ"
+    time: 60
+    xp-amount: 10
+    max-items: 5760
+
+    place-item:
+      material: SPAWNER
+      name: "&7Magma Cube Spawner"
+      lore:
+        - "&7Place this down for"
+        - "&7a Magma Cube spawner."
+
+    gui-icon:
+      material: MAGMA_CREAM
+      name: "&7%amount% Magma Cube Spawner"
+      lore:
+        - "&#34ee80(%fill-percentage%% filled)"
+
+    item:
+      layout:
+        - MAGMA_CREAM
+      drops:
+        MAGMA_CREAM: 2
+      prices:
+        MAGMA_CREAM: 1.0
+
+    hologram:
+      lines:
+        - "&7%amount% &fMagma Cube spawner"
+        - "xp: %xp-amount%/%max-xp-amount%"
+        - "items: %item-amount%/%max-item-amount%"
+      offset: 1.2

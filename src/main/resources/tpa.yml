@@ -1,0 +1,81 @@
+# In case some players are trying to teleport-trap by teleport accepting while they are too high in the air.
+# This will ensure the player gets teleported at the ground.
+safe-teleport: true
+
+# Limitation teleports per day per person
+# -1 to disable
+teleport-limitations: 999999999
+
+# Minimum seconds before the same player can send you the same request again.
+tpa:
+  request-cooldown-seconds: 10
+
+data:
+  # After how much time to automatically cancel the request, in seconds.
+  clear-time: 120
+
+world-nicknames:
+  world: 'Overworld'
+  world_nether: "Nether"
+  world_the_end: "End"
+
+sounds:
+  accept-teleport: ENTITY_EXPERIENCE_ORB_PICKUP
+  count-down: BLOCK_TRIPWIRE_CLICK_ON
+  information-click: ENTITY_ENDERMAN_TELEPORT
+  error: ENTITY_VILLAGER_NO
+
+
+messages:
+  config-reload: '&aReloaded successfully in %ms%ms.'
+  user-not-found: '&7User &#00c1fe%player%&f was not found online!'
+  self-teleport: '&#e00202You cannot teleport to your self!'
+  non-valid-request: '&cTeleport request does not exist.'
+  teleport-countdown: '&7Teleporting in &#00c1fe%time%&7 seconds.'
+  teleport-countdown-actionbar: '&7Teleporting in &#00c1fe%time%&7 seconds.'
+  teleport-cancelled: '&cTeleport has been cancelled!'
+  no-requests-found: '&cDoes not have any teleport requests.'
+  accepted-teleport: '&7You accepted this teleport.'
+  target-accepted-teleport: '&a%player% &7accepted your request'
+  receive-request: '&#00c1fe%player% &7sent you a tpa request.
+  <click:run_command:/tpaccept %player%>&#3498db[CLICK TO ACCEPT]</click>
+  |&cThis teleport request might be a tp trap.'
+
+  receive-here-request: '&#00c1fe%player% sent you a tphere request.
+  <click:run_command:/tpaccept %player%>&#3498db[CLICK TO ACCEPT]</click>
+  |&cThis teleport request might be a tp trap.'
+
+  sent-request: '&7You sent &#00c1fe%player%&7 a teleport request. &cThis teleport request might be a tp trap.'
+  sent-here-request: '&7You sent &#00c1fe%player%&7 a tphere request.'
+
+  cancelled-request: '&cYou successfully declined %player% request.'
+  cancelled-request-sender: '&c%player% has declined your teleport request.'
+
+  tpa-toggle-on: '&aYou''re now accepting tpa requests. &7(/tpaheretoggle for tphere)'
+  tpa-toggle-off: '&aYou''re no longer accepting tpa requests. &7(/tpaheretoggle for tphere)'
+  block-tpa-request: '&cThat user is not accepting tpa requests.'
+
+  tpa-here-toggle-on: '&7You''re now accepting tphere requests.'
+  tpa-here-toggle-off: '&7You''re no longer accepting tphere requests.'
+  block-tphere-request: '&#e00202That user is not accepting tphere requests.'
+
+  request-cooldown: '&#e00202You''re on cooldown for sending requests to this player.'
+  cancel-requests: '&#e00202You''ve cancelled all of the TPA requests.'
+  cancel-requests-failed: '&#e00202You did not make any TPA requests to cancel.'
+  teleport-limit-reached: '&cYou have reached your daily teleport limit of %limit%.'
+
+  tpa-gui-toggle: '&7You have toggled the TPA GUI to %mode%.'
+
+  tpa-request-sender-actionbar: '&7You sent &#00c1fe%player%&7 a teleport request.'
+  tpa-here-request-sender-actionbar: '&7You sent &#00c1fe%player%&7 a tphere request.'
+
+  tpa-request-requester-actionbar: '&#00c1fe%player% &7sent you a tpa request.'
+  tpa-here-request-requester-actionbar: '&#00c1fe%player% &7sent you a tphere request.'
+
+  teleport-movement-cancellation-action-bar: '&cTeleportation has been canceled as you have moved!'
+
+  tpa-toggle-on-actionbar: '&7You''re now accepting tpa requests.'
+  tpa-here-toggle-on-actionbar: '&7You''re now accepting tphere requests.'
+
+  tpa-toggle-off-actionbar: '&7You''re no longer accepting tpa requests.'
+  tpa-here-toggle-off-actionbar: '&7You''re no longer accepting tphere requests.'

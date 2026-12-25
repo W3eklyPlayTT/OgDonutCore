@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 1
+  item-2:
+    material: IRON_INGOT
+    amount: 1
+trade-item:
+  material: STICKY_PISTON

@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 22
+  item-2:
+    material: IRON_INGOT
+    amount: 20
+trade-item:
+  material: BARREL

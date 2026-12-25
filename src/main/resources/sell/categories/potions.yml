@@ -1,0 +1,39 @@
+progress-icon:
+  display-name: '&#00f986ᴘᴏᴛɪᴏɴѕ'
+  material: BREWING_STAND
+  amount: 1
+  lore:
+    - '&fSell potions and brewing materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ᴘᴏᴛɪᴏɴѕ'
+  material: BREWING_STAND
+  amount: 1
+  lore:
+    - '&fSell potions and brewing materials to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 16
+progress-title: 'ᴘᴏᴛɪᴏɴѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  BREWING_STAND:
+    price-per-unit: 1
+  POTION:
+    price-per-unit: 3.5
+  LINGERING_POTION:
+    price-per-unit: 10
+  SPLASH_POTION:
+    price-per-unit: 10

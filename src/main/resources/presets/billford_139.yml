@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 10
+  item-2:
+    material: IRON_INGOT
+    amount: 32
+trade-item:
+  material: TNT

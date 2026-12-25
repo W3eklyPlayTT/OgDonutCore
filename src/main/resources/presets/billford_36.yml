@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 3
+  item-2:
+    material: OAK_LOG
+    amount: 15
+trade-item:
+  material: PISTON

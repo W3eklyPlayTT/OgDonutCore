@@ -1,0 +1,104 @@
+combat:
+  duration: 15
+  kill-on-logout: true
+  disable-elytra: true
+  disable-enderpearls: true
+  ignore-op: false
+  actionbar:
+    enabled: true
+    message: '&8Combat: &#00ADFC{time}s'
+  reminder:
+    enabled: false
+    interval: 5
+blocked-commands:
+  - spawn
+  - home
+  - warp
+  - tpa
+  - tpahere
+  - rtp
+  - afk
+  - back
+messages:
+  prefix: ''
+  enter-combat: '&c⚔ You are now in combat!'
+  leave-combat: '&a✔ You are no longer in combat.'
+  blocked-command: '&cYou cannot use /{command} while in combat!'
+  elytra-blocked: ''
+  enderpearl-blocked: ''
+  region-blocked: ''
+  logout-death: ''
+  TEAM:
+    NO-TEAM: "&cYou don't have a team. Type /team create (name) to create a team."
+    ALREADY-EXISTS: '&cYou cannot create a team with this name, it is already taken.'
+    TEAM-CREATED: '&aTeam created.'
+    TEAM-DISBANDED: '&7Team disbanded.'
+    ALREADY-IN-TEAM: '&cYou are already in a team.'
+    NOT-LEADER: '&cYou are not the leader.'
+    PLAYER-IN-TEAM: '&c{player} is already in a team.'
+    TEAM-FULL: '&cTeam has reached the maximum members.'
+    INVITE-SENT: '&eYou have invited &a{player} &eto join the team.'
+    NO-PENDING-INVITES: '&cYou have no pending invites for &6{team}&c.'
+    JOIN-SUCCESS: '&aYou have joined to &e{team}&a.'
+    KICK-SUCCESS: '&aSuccessfully kicked &7({player}).'
+    KICKED-FROM-TEAM: '&aYou have been kicked from the team.'
+    TEAM-CHAT-ENABLED: '&7You enabled team chat.'
+    TEAM-CHAT-DISABLED: '&7You disabled team chat.'
+    NO-TEAM-HOME: '&7Your team does not have a home.'
+    TEAM-HOME-DELETED: '&7Team home deleted.'
+    TEAM-HOME-SET: '&7Team home set'
+    TEAM-NOT-EXIST: '&cUser/team does not exist.'
+    INVITED-TO-JOIN: '&7You have been invited to join the &a{team}&7 team!'
+    CLICK-TO-JOIN: '&b[Click to join]'
+    HOVER-JOIN: '&eClick to join the {team} team.'
+    JOINED-BROADCAST: '&a{player} &ehas joined the team.'
+  invite-already-sent: '&cYou already sent an invite to this player.'
+  invite-expired: '&cThis invite has expired.'
+  invite-accepted: '&7Invite accepted.'
+  invite-denied: '&7Invite denied.'
+  player-not-online: '&cThis player is not online.'
+  team-left: '&7You left the team.'
+  home-blocked-region: '&cYou cannot set homes on this region.'
+  search-name: '&7Type team member name to search'
+  teleport-move-cancel: '&cThe teleport was cancelled because you moved.'
+  teleport-home-success: '&7You teleported to your home'
+  teleporting-pending: '&7Teleporting in &b%seconds% &7seconds'
+double-jump:
+  # Double jump is available only in these worlds (RTP areas are still excluded).
+  enabled-worlds:
+    - Spawn
+    - AFK
+  height: 1.1
+  forward: 0.65
+fly:
+  world: Spawn
+Blocked-Worlds:
+  - Spawn
+  - AFK
+  - zelduels_arenas
+settings:
+  delay-to-teleport-in-seconds: 5
+home-permissions:
+  1: home.teleport.1
+  2: home.teleport.2
+  3: home.teleport.3
+  4: home.teleport.4
+  5: home.teleport.5
+billford:
+  current-preset: billford_189
+  preset-change-interval: 1h
+  last-preset-change: 0
+  presets: []
+Messages:
+  no-preset-configured: '&cNo active Billford preset is configured!'
+  preset-not-found: '&cThe active Billford preset could not be found!'
+  no-required-items: '&cYou dont have the required items to trade!'
+  no-trade-item: '&cThis preset has no trade item configured!'
+  inventory-full: '&cYour inventory is full! Make some space first.'
+  preset-changed: ''
+max-team-members: 50
+request-expiration-minutes: 5
+Sound:
+  information-click: BLOCK_TRIPWIRE_CLICK_ON
+  teleport-success: ENTITY_ENDERMAN_TELEPORT
+  teleport-cancel: ENTITY_VILLAGER_NO

@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 32
+  item-2:
+    material: COBBLESTONE
+    amount: 26
+trade-item:
+  material: EMERALD

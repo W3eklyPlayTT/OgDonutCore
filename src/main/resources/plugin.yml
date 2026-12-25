@@ -1,0 +1,471 @@
+main: com.w3eklyplaytt.OgDonutCore
+version: 1.0.0
+name: OgDonutCore
+author: W3ekly_Play_TT
+description: A Minecraft development project.
+api-version: 1.21
+
+depend: [Vault, voicechat]
+softdepend: [PlaceholderAPI, packetevents, GrimAC, TotemGuard, TAB, FancyHolograms]
+
+commands:
+  spawn:
+    description: Teleport to the primary spawn.
+    usage: /spawn
+    permission: donutcore.spawn.use
+    aliases: [spawns]
+
+  afk:
+    description: Open the separate AFK location menu.
+    usage: /afk [menu|set|remove|list|reload]
+    permission: donutcore.spawn.use
+
+  setspawn:
+    description: Set a spawn point at your location.
+    usage: /setspawn
+    permission: donutcore.spawn.admin
+
+  delspawn:
+    description: Delete a spawn by number.
+    usage: /delspawn <number>
+    permission: donutcore.spawn.admin
+
+  spawnlist:
+    description: List all configured spawns.
+    usage: /spawnlist
+    permission: donutcore.spawn.admin
+
+  warp:
+    description: Teleport to a named warp or manage warps.
+    usage: /warp <name|set|delete|list|reload>
+    aliases: [warps]
+
+  bal:
+    description: Check your balance.
+    usage: /bal [player]
+    permission: donutcore.eco.bal
+    aliases: [balance, money]
+  baltop:
+    description: View the balance leaderboard.
+    usage: /baltop
+    permission: donutcore.eco.bal
+
+  pay:
+    description: Pay another player.
+    usage: /pay <player> <amount>
+    permission: donutcore.eco.pay
+
+  disablepay:
+    description: Toggle whether you can receive /pay payments.
+    usage: /disablepay
+
+  mobspawn:
+    description: Toggle a personal area where mobs cannot spawn.
+    usage: /mobspawn
+
+  namechanger:
+    description: Change your visible Minecraft profile name and skin.
+    usage: /namechanger <username|reset>
+
+  staff:
+    description: Open the staff or helper panel
+    usage: /staff [spec|tp|invsee|sus|vanish|unspec|namehide <player>]
+  tp:
+    description: Teleport staff to an online player.
+    usage: /tp <player>
+    permission: ogdonutcore.staff
+  sc:
+    description: Send a message to staff with the staff chat permission.
+    usage: /sc <message>
+    permission: ogdonutcore.sc
+
+  gmc:
+    description: Switch to Creative mode.
+    usage: /gmc
+    permission: ogdonutcore.gamemode.creative
+  gms:
+    description: Switch to Survival mode.
+    usage: /gms
+    permission: ogdonutcore.staff
+  gmsp:
+    description: Switch to Spectator mode.
+    usage: /gmsp
+    permission: ogdonutcore.staff
+
+  helperpanel:
+    description: Open the helper mute and unmute panel.
+    usage: /helperpanel
+
+  offend:
+    description: Apply a configured staff reason to a player
+    usage: /offend <player> <reason> | reload
+
+  crate:
+    description: Open and manage crates and keyalls
+    usage: /crate [id|create|edit|delete|setblock|setholo|givekey|keyall|reload]
+
+  shop:
+    description: Open the configurable server shop.
+    usage: /shop [reload]
+    permission: donutcore.shop.use
+
+  ah:
+    description: Open and manage player auctions.
+    usage: /ah [sell <price>|buy <id>|cancel <id>]
+    aliases: [auctionhouse, auction]
+
+  sell:
+    description: Open the item selling menu.
+    usage: /sell
+    permission: donutcore.sell.use
+
+  sellmultipler:
+    description: View sell multiplier categories and progress.
+    usage: /sellmultipler
+    aliases: [sellmultiplier]
+    permission: donutcore.sell.use
+
+  sellhistory:
+    description: View your sell history.
+    usage: /sellhistory
+    permission: donutcore.sell.use
+
+  selladmin:
+    description: View a player's sell history.
+    usage: /selladmin [user]
+
+  settings:
+    description: Open your player settings menu.
+    usage: /settings
+    permission: donutcore.settings.use
+  antiesp:
+    description: Reload OgDonutCore's anti-ESP settings.
+    usage: /antiesp reload
+    permission: ogdonutcore.antiesp.admin
+  settingsapply:
+    description: Apply a player preference state from settings.yml.
+    usage: /settingsapply <feature> <player> <on|off>
+    permission: ogdonutcore.settings.internal
+
+  stats:
+    description: View your own or another player's statistics.
+    usage: /stats [player]
+    aliases: [stat]
+
+  leaderboards:
+    description: Open the leaderboards menu or view a ranking.
+    usage: /leaderboards [type] [page]
+    aliases: [leaderboard, lb]
+
+  tpa:
+    description: Request to teleport to a player.
+    usage: /tpa <player>
+    permission: ogdonutcore.tpa.use
+  tpahere:
+    description: Request a player to teleport to you.
+    usage: /tpahere <player>
+    permission: ogdonutcore.tpa.use
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept [player]
+    permission: ogdonutcore.tpa.use
+  tpdeny:
+    description: Decline a teleport request.
+    usage: /tpdeny [player]
+    permission: ogdonutcore.tpa.use
+  tpacancel:
+    description: Cancel your outstanding teleport requests.
+    usage: /tpacancel
+    permission: ogdonutcore.tpa.use
+  tpatoggle:
+    description: Toggle incoming TPA requests.
+    usage: /tpatoggle [player] [on|off]
+    permission: ogdonutcore.tpa.use
+  tpaheretoggle:
+    description: Toggle incoming TPA here requests.
+    usage: /tpaheretoggle [player] [on|off]
+    permission: ogdonutcore.tpa.use
+  tpatogglegui:
+    description: Toggle TPA confirmation menus.
+    usage: /tpatogglegui [player] [on|off]
+    permission: ogdonutcore.tpa.use
+
+  worth:
+    description: View prices for sellable items.
+    usage: /worth
+    permission: donutcore.sell.use
+
+  buildmode:
+    description: Toggle personal spawn build mode.
+    usage: /buildmode
+    permission: donutcore.buildmode
+
+  eco:
+    description: Admin economy management.
+    usage: /eco <give|take|set|reset> <player> <amount>
+    permission: donutcore.eco.admin
+
+  whitelister:
+    description: Manage the server-wide command whitelist.
+    usage: /whitelister <reload|list>
+    permission: ogdonutcore.whitelister.admin
+    aliases: [wl]
+
+  nv:
+    description: Toggle infinite night vision.
+    usage: /nv
+    aliases: [nightvision]
+  media:
+    description: View media rank information.
+    usage: /media
+  discord:
+    description: Show the server Discord information.
+    usage: /discord
+  rules:
+    description: View server rules.
+    usage: /rules
+  help:
+    description: View server information.
+    usage: /help
+  store:
+    description: Show the server store information.
+    usage: /store
+  msg:
+    description: Send a private message.
+    usage: /msg <player> <message>
+    aliases: [message]
+  reply:
+    description: Reply to your last private message.
+    usage: /reply <message>
+    aliases: [r]
+  togglechat:
+    description: Toggle receiving public chat.
+    usage: /togglechat
+  msgtoggle:
+    description: Toggle receiving private messages.
+    usage: /msgtoggle
+  disablechat:
+    description: Disable public chat for a player.
+    usage: /disablechat <player>
+    permission: ogdonutcore.chat.admin
+  enablechat:
+    description: Enable public chat for a player.
+    usage: /enablechat <player>
+    permission: ogdonutcore.chat.admin
+  bypasschat:
+    description: Toggle staff chat filter and preference bypass.
+    usage: /bypasschat
+    permission: ogdonutcore.chat.bypass
+  spawner:
+    description: Manage virtual stacked spawners.
+    usage: /spawner [give|list|reload]
+  tools:
+    description: Give or configure OgDonutCore tools.
+    usage: /tools give <drill|sellaxe|treeaxe> [player] [hours]
+  disablelore:
+    description: Toggle worth lore for a player.
+    usage: /disablelore <player>
+    permission: donutcore.sell.admin
+  odcban:
+    description: Ban a player with the OgDonutCore ban screen.
+    usage: /odcban <player> [duration] [reason]
+    aliases: [ban, tempban]
+  odcunban:
+    description: Remove an OgDonutCore ban.
+    usage: /odcunban <player>
+    aliases: [unban]
+  checkban:
+    description: Look up a ban by its OgDonutCore ban ID.
+    usage: /checkban <id>
+  odcmute:
+    description: Mute a player.
+    usage: /odcmute <player> [reason]
+    aliases: [mute]
+  odcunmute:
+    description: Unmute a player.
+    usage: /odcunmute <player>
+    aliases: [unmute]
+  enderchest:
+    description: Open your 54-slot custom ender chest.
+    usage: /enderchest
+    aliases: [ec]
+  endersee:
+    description: Open a player's custom ender chest.
+    usage: /endersee <player>
+    permission: ogdonutcore.endersee
+  invsee:
+    description: View an online inventory or saved offline inventory snapshot.
+    usage: /invsee <player>
+  otp:
+    description: Teleport to a player's current or last saved logout location.
+    usage: /otp <player>
+  billford:
+    description: Open the Billford trading menu.
+    usage: /billford
+  homes:
+    description: Open and manage your homes.
+    usage: /homes
+    aliases: [home]
+  adminshome:
+    description: Open the admin panel for a player's home slot.
+    usage: /adminshome <user> <slot>
+    permission: ogdonutcore.homes.admin
+  comeback:
+    description: Play the OG DonutSMP comeback scene for everyone online.
+    usage: /comeback
+    permission: ogdonutcore.comeback
+  team:
+    description: Create and manage teams.
+    usage: /team <create|invite|join|leave|home|chat>
+    aliases: [teams]
+  teamchat:
+    description: Toggle team chat or send a team message.
+    usage: /teamchat [message]
+    aliases: [tc]
+  rtp:
+    description: Open the random teleport menu or teleport to a named zone.
+    usage: /rtp [overworld|nether|end]
+  rtpzone:
+    description: Configure a selectable random teleport area.
+    usage: /rtpzone <wand|set <name>|remove <name>|end <on|off> [reason]|reload>
+    permission: ogdonutcore.rtp.admin
+  fly:
+    description: Toggle flight in the Spawn world.
+    usage: /fly
+    permission: ogdontucore.fly
+  portal:
+    description: Create command-triggering portal areas.
+    usage: /portals <wand|afk|create <name>|addcommand|removecommand|remove|list|reload>
+    aliases: [portals]
+    permission: ogdonutcore.portals.admin
+
+permissions:
+  donutcore.spawn.use:
+    description: Allows a player to open the spawn GUI.
+    default: true
+  donutcore.spawn.admin:
+    description: Allows setting and removing spawns.
+    default: op
+  donutcore.eco.bal:
+    description: Allows checking balances.
+    default: true
+  donutcore.eco.pay:
+    description: Allows paying other players.
+    default: true
+  donutcore.eco.admin:
+    description: Allows admin economy commands.
+    default: op
+  donutcore.shop.use:
+    description: Allows opening the server shop.
+    default: true
+  donutcore.shop.admin:
+    description: Allows reloading the server shop configuration.
+    default: op
+  donutcore.sell.use:
+    description: Allows selling items and viewing prices and history.
+    default: true
+  donutcore.sell.admin:
+    description: Allows viewing another player's sell history.
+    default: op
+  donutcore.settings.use:
+    description: Allows opening and using the settings menu.
+    default: true
+  ogdonutcore.tpa.use:
+    description: Use player teleport requests.
+    default: true
+  ogdonutcore.tpa.admin:
+    description: Change teleport request settings for other players.
+    default: op
+  ogdonutcore.leaderboards.refresh:
+    description: Refresh or reload the cached leaderboards.
+    default: op
+  ogdonutcore.warp.admin:
+    description: Set, delete, and reload server warps.
+    default: op
+  donutcore.buildmode:
+    description: Allows an operator to bypass spawn block protection for themselves.
+    default: op
+  donutcore.mobspawn:
+    description: Allows toggling a personal mob-free area.
+    default: true
+  ogdonutcore.chat.admin:
+    description: Disable public chat for players.
+    default: op
+  ogdonutcore.chat.bypass:
+    description: Bypass public chat filters and preferences.
+    default: op
+  ogdonutcore.voice.alert:
+    description: Receive local voice moderation alerts.
+    default: op
+  ogdonutcore.antiddos.bypass:
+    description: Bypass OgDonutCore's command rate limit.
+    default: op
+  ogdonutcore.antiesp.admin:
+    description: Reload OgDonutCore anti-ESP configuration.
+    default: op
+  ogdonutcore.antiesp.bypass:
+    description: See the real contents of blocks hidden by OgDonutCore anti-ESP.
+    default: op
+  ogdonutcore.settings.internal:
+    description: Apply a player preference state through settings configuration actions.
+    default: op
+  ogdonutcore.whitelister.admin:
+    description: Allows managing and bypassing the command whitelist.
+    default: op
+  ogdonutcore.whitelister.bypass:
+    description: Allows bypassing the command whitelist.
+    default: op
+  ogdonutcore.staff:
+    description: Use moderator and administrator staff tools
+    default: op
+  ogdonutcore.sc:
+    description: Read and send OgDonutCore staff chat messages.
+    default: op
+  ogdonutcore.gamemode.creative:
+    description: Use the /gmc Creative mode shortcut.
+    default: op
+  ogdonutcore.staff.helper:
+    description: Open the helper mute panel and see vanished staff
+    default: op
+  ogdonutcore.staff.offend:
+    description: Run configured /offend reason commands
+    default: op
+  donutcore.crate.admin:
+    description: Manage crates, crate rewards, holograms, and keyalls
+    default: op
+  donutcore.spawner.admin:
+    description: Give and reload virtual spawners.
+    default: op
+  donutcore.spawner.silktouch:
+    description: Break spawners with Silk Touch.
+    default: op
+  ogdonutcore.tools.admin:
+    description: Give and configure OgDonutCore custom tools.
+    default: op
+  ogdonutcore.staff.ban:
+    description: Use the OgDonutCore ban and unban commands.
+    default: op
+  ogdonutcore.staff.mute:
+    description: Use the OgDonutCore mute and unmute commands.
+    default: op
+  ogdonutcore.endersee:
+    description: View and edit another player's custom ender chest.
+    default: op
+  ogdonutcore.homes.admin:
+    description: View and manage another player's homes.
+    default: op
+  ogdonutcore.rtp.admin:
+    description: Create and manage random teleport zones.
+    default: op
+  ogdonutcore.rtp.bypass:
+    description: Bypass RTP cooldowns.
+    default: op
+  ogdontucore.fly:
+    description: Toggle flight in the Spawn world.
+    default: op
+  ogdonutcore.portals.admin:
+    description: Create and manage command-triggering portal areas.
+    default: op
+  ogdonutcore.comeback:
+    description: Start the OG DonutSMP comeback cinematic.
+    default: op

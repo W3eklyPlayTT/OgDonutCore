@@ -1,0 +1,17 @@
+Title: "&7Confirm Deletion"
+Size: 27
+
+Items:
+  Confirm-Delete:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 15
+    name: "&#00FF00confirm"
+    lore:
+      - "&fClick to delete"
+
+  Cancel-Delete:
+    material: RED_STAINED_GLASS_PANE
+    slot: 11
+    name: "&#FF0000cancel"
+    lore:
+      - "&FClick to cancel"

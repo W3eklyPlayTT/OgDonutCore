@@ -1,0 +1,124 @@
+# Random teleport settings. Coordinates are inclusive.
+prefix: "&#d00000ʀᴛᴘ &8» "
+settings:
+  cooldown: 10
+  warmup: 5
+  max-attempts: 100
+  cancel-on-move: true
+  cancel-on-damage: true
+  cancel-on-teleport: true
+  enable-cooldown: true
+  enable-warmup: true
+  cooldown-bypass-permission: rtp.cooldown.bypass
+
+# /rtp aliases resolve to these worlds. Use /rtpzone end off <reason> to disable End RTP.
+worlds:
+  overworld:
+    world: world
+  nether:
+    world: world_nether
+  end:
+    world: world_the_end
+    enabled: true
+    disabled-reason: "End RTP is temporarily disabled."
+    disabled-material: BARRIER
+    disabled-name: "&#ff5555End RTP is disabled"
+    disabled-lore:
+      - "&#b8b8b8{reason}"
+
+# Materials players may not arrive on or in.
+blacklisted-blocks:
+  - LAVA
+  - WATER
+  - POWDER_SNOW
+  - MAGMA_BLOCK
+blacklisted-biomes: []
+# Empty means any safe solid floor is allowed; otherwise list the accepted floor materials.
+allowed-blocks: []
+
+# RTP world bounds used by the world picker GUI. Edit these ranges to fit your server.
+regions:
+  world:
+    min-x: -5000
+    max-x: 5000
+    min-z: -5000
+    max-z: 5000
+    min-y: 50
+    max-y: 319
+  world_nether:
+    min-x: -2500
+    max-x: 2500
+    min-z: -2500
+    max-z: 2500
+    min-y: 32
+    max-y: 120
+  world_the_end:
+    min-x: -1000
+    max-x: 1000
+    min-z: -1000
+    max-z: 1000
+    min-y: 0
+    max-y: 120
+
+# Additional cuboid zones are added with /rtpzone wand, then /rtpzone set <name>.
+zones: {}
+
+# Players currently inside this cuboid share one 15-second countdown, then teleport together.
+# Create the entry area with /rtpzone wand and /rtpzone set rtpzone.
+automatic-teleport:
+  enabled: true
+  entry-zone: rtpzone
+  destination: world
+  countdown-seconds: 15
+  chat-countdown: true
+  title: "&cʀᴛᴘ ᴢᴏɴᴇ"
+  subtitle: "&fTeleporting In {time}s"
+  messages:
+    countdown: "&#b8b8b8Teleporting in &#00c1fe{time}&#b8b8b8 seconds."
+    teleported: "&#b8b8b8You have been teleported."
+    teleport-failed: "&#ff5555We couldn't find a safe place to teleport you."
+    destination-missing: "&#ff5555The RTP destination is not configured."
+
+zone-wand:
+  name: "&#00c1feRTP Zone Wand"
+  lore:
+    - "&#b8b8b8Left click: set point 1"
+    - "&#b8b8b8Right click: set point 2"
+
+messages:
+  usage: "&#b8b8b8Use &#ffffff/rtp &#b8b8b8or &#ffffff/rtp <overworld|nether|end>&#b8b8b8."
+  end-disabled: "&#ff5555End RTP is disabled: &#ffffff{reason}"
+  end-disabled-admin: "&#ffff55The End RTP is disabled. Reason: &#ffffff{reason}"
+  end-enabled: "&#55ff55The End RTP is enabled."
+  destination-not-found: "&#ff5555No RTP world or zone named &#ffffff{destination}&#ff5555 is configured."
+  reloaded: "&#55ff55RTP configuration reloaded."
+  wand-given: "&#55ff55Use the wand on two corner blocks, then run &#ffffff/rtpzone set <name>&#55ff55."
+  selection-required: "&#ff5555Select both corners with the RTP wand first."
+  selection-world-mismatch: "&#ff5555Both selection points must be in the same world."
+  invalid-zone-name: "&#ff5555Zone names may only contain letters, numbers, _ and -."
+  zone-saved: "&#55ff55RTP area saved as &#ffffff{zone}&#55ff55. Set automatic-teleport.entry-zone to this name to make it the entry zone."
+  zone-removed: "&#55ff55RTP zone removed."
+  zone-usage: "&#ffff55Usage: /rtpzone <wand|set <name>|remove <name>|reload>"
+  selection-point-1: "&#55ff55RTP zone point 1: &#ffffff{location}"
+  selection-point-2: "&#55ff55RTP zone point 2: &#ffffff{location}"
+  teleport-success: "&#b8b8b8Teleported successfully!"
+  teleport-failed: "&#b8b8b8Failed to find a safe location! Please try again."
+  cooldown-active: "&#b8b8b8You must wait &#00c1fe{time} &#b8b8b8before using RTP again!"
+  warmup-started: "&#b8b8b8Teleporting in &#00c1fe{time}&#b8b8b8... Don't move!"
+  warmup-started-actionbar: "&#b8b8b8Teleporting in &#00c1fe{time}&#b8b8b8..."
+  warmup-cancelled: "&#ff5555Teleportation cancelled! You moved or took damage."
+  no-permission: "&#ff5555You don't have permission to use this command!"
+
+sounds:
+  enter_region:
+    sound: BLOCK_BEACON_POWER_SELECT
+    pitch: 0.5
+  countdown:
+    sound: BLOCK_BEACON_AMBIENT
+    pitch: 0.5
+  exit_region:
+    sound: BLOCK_BEACON_DEACTIVATE
+    pitch: 0.5
+  teleported:
+    sound: BLOCK_END_GATEWAY_SPAWN
+    pitch: 0.5

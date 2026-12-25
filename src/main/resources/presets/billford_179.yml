@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 18
+  item-2:
+    material: GOLD_INGOT
+    amount: 24
+trade-item:
+  material: LECTERN

@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 14
+  item-2:
+    material: OAK_LOG
+    amount: 28
+trade-item:
+  material: TRIPWIRE_HOOK

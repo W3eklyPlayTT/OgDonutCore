@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 6
+  item-2:
+    material: LAPIS_LAZULI
+    amount: 4
+trade-item:
+  material: TRIPWIRE_HOOK

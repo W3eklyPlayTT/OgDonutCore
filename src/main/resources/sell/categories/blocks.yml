@@ -1,0 +1,1359 @@
+progress-icon:
+  display-name: '&#00f986ʙʟᴏᴄᴋѕ'
+  material: BRICK
+  amount: 1
+  lore:
+    - '&fSell blocks and placeable items to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&fView your progress below'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+categories-icon:
+  display-name: '&#00f986ʙʟᴏᴄᴋѕ'
+  material: BRICK
+  amount: 1
+  lore:
+    - '&fSell blocks and placeable items to'
+    - '&fupgrade ur sell multiplier!'
+    - ''
+    - '&7Progress to &f %multiplier%x'
+    - '&f%progress-bar% &f &#00f986%progress%%'
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  custom-model-data: 1
+base-multiplier: 1.0
+inventory-slot: 17
+progress-title: 'ʙʟᴏᴄᴋѕ ᴘʀᴏɢʀᴇѕѕ'
+allowed-types:
+  DIRT:
+    price-per-unit: 2
+  STONE:
+    price-per-unit: 4
+  GRANITE:
+    price-per-unit: 4
+  POLISHED_GRANITE:
+    price-per-unit: 4
+  DIORITE:
+    price-per-unit: 4
+  POLISHED_DIORITE:
+    price-per-unit: 4
+  ANDESITE:
+    price-per-unit: 4
+  POLISHED_ANDESITE:
+    price-per-unit: 4
+  DEEPSLATE:
+    price-per-unit: 4
+  COBBLED_DEEPSLATE:
+    price-per-unit: 4
+  POLISHED_DEEPSLATE:
+    price-per-unit: 8
+  CALCITE:
+    price-per-unit: 4
+  TUFF:
+    price-per-unit: 5
+  DRIPSTONE_BLOCK:
+    price-per-unit: 6
+  COARSE_DIRT:
+    price-per-unit: 6
+  PODZOL:
+    price-per-unit: 4
+  ROOTED_DIRT:
+    price-per-unit: 5
+  MUD:
+    price-per-unit: 8
+  CRIMSON_NYLIUM:
+    price-per-unit: 1
+  WARPED_NYLIUM:
+    price-per-unit: 1
+  COBBLESTONE:
+    price-per-unit: 3
+  OAK_PLANKS:
+    price-per-unit: 4
+  SPRUCE_PLANKS:
+    price-per-unit: 4
+  BIRCH_PLANKS:
+    price-per-unit: 4
+  JUNGLE_PLANKS:
+    price-per-unit: 4
+  ACACIA_PLANKS:
+    price-per-unit: 4
+  CHERRY_PLANKS:
+    price-per-unit: 4
+  DARK_OAK_PLANKS:
+    price-per-unit: 4
+  MANGROVE_PLANKS:
+    price-per-unit: 4
+  BAMBOO_PLANKS:
+    price-per-unit: 4
+  CRIMSON_PLANKS:
+    price-per-unit: 4
+  WARPED_PLANKS:
+    price-per-unit: 4
+  BAMBOO_MOSAIC:
+    price-per-unit: 1
+  SAND:
+    price-per-unit: 3
+  SUSPICIOUS_SAND:
+    price-per-unit: 1
+  SUSPICIOUS_GRAVEL:
+    price-per-unit: 1
+  RED_SAND:
+    price-per-unit: 4
+  GRAVEL:
+    price-per-unit: 3
+  COAL_BLOCK:
+    price-per-unit: 120
+  RAW_IRON_BLOCK:
+    price-per-unit: 175
+  RAW_COPPER_BLOCK:
+    price-per-unit: 200
+  RAW_GOLD_BLOCK:
+    price-per-unit: 400
+  AMETHYST_BLOCK:
+    price-per-unit: 50
+  BUDDING_AMETHYST:
+    price-per-unit: 20
+  EXPOSED_COPPER:
+    price-per-unit: 5
+  WEATHERED_COPPER:
+    price-per-unit: 5
+  OXIDIZED_COPPER:
+    price-per-unit: 5
+  CUT_COPPER:
+    price-per-unit: 5
+  EXPOSED_CUT_COPPER:
+    price-per-unit: 5
+  WEATHERED_CUT_COPPER:
+    price-per-unit: 5
+  OXIDIZED_CUT_COPPER:
+    price-per-unit: 5
+  CUT_COPPER_STAIRS:
+    price-per-unit: 5
+  EXPOSED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  WEATHERED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  OXIDIZED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  CUT_COPPER_SLAB:
+    price-per-unit: 2
+  EXPOSED_CUT_COPPER_SLAB:
+    price-per-unit: 2
+  WEATHERED_CUT_COPPER_SLAB:
+    price-per-unit: 2
+  OXIDIZED_CUT_COPPER_SLAB:
+    price-per-unit: 2
+  WAXED_COPPER_BLOCK:
+    price-per-unit: 5
+  WAXED_EXPOSED_COPPER:
+    price-per-unit: 5
+  WAXED_WEATHERED_COPPER:
+    price-per-unit: 5
+  WAXED_OXIDIZED_COPPER:
+    price-per-unit: 5
+  WAXED_CUT_COPPER:
+    price-per-unit: 5
+  WAXED_EXPOSED_CUT_COPPER:
+    price-per-unit: 5
+  WAXED_WEATHERED_CUT_COPPER:
+    price-per-unit: 5
+  WAXED_OXIDIZED_CUT_COPPER:
+    price-per-unit: 5
+  WAXED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  WAXED_EXPOSED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  WAXED_WEATHERED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  WAXED_OXIDIZED_CUT_COPPER_STAIRS:
+    price-per-unit: 7
+  WAXED_CUT_COPPER_SLAB:
+    price-per-unit: 4
+  WAXED_EXPOSED_CUT_COPPER_SLAB:
+    price-per-unit: 4
+  WAXED_WEATHERED_CUT_COPPER_SLAB:
+    price-per-unit: 4
+  WAXED_OXIDIZED_CUT_COPPER_SLAB:
+    price-per-unit: 4
+  CHERRY_LOG:
+    price-per-unit: 4
+  MANGROVE_LOG:
+    price-per-unit: 4
+  MANGROVE_ROOTS:
+    price-per-unit: 4
+  MUDDY_MANGROVE_ROOTS:
+    price-per-unit: 5
+  STRIPPED_CHERRY_LOG:
+    price-per-unit: 4
+  STRIPPED_MANGROVE_LOG:
+    price-per-unit: 4
+  STRIPPED_CHERRY_WOOD:
+    price-per-unit: 4
+  STRIPPED_MANGROVE_WOOD:
+    price-per-unit: 4
+  STRIPPED_BAMBOO_BLOCK:
+    price-per-unit: 4
+  CHERRY_WOOD:
+    price-per-unit: 4
+  MANGROVE_WOOD:
+    price-per-unit: 4
+  SPONGE:
+    price-per-unit: 550
+  GLASS:
+    price-per-unit: 20
+  TINTED_GLASS:
+    price-per-unit: 20
+  SANDSTONE:
+    price-per-unit: 5
+  CHISELED_SANDSTONE:
+    price-per-unit: 4
+  CUT_SANDSTONE:
+    price-per-unit: 4
+  COBWEB:
+    price-per-unit: 3
+  GRASS_BLOCK:
+    price-per-unit: 4
+  WHITE_WOOL:
+    price-per-unit: 4
+  ORANGE_WOOL:
+    price-per-unit: 6
+  MAGENTA_WOOL:
+    price-per-unit: 6
+  LIGHT_BLUE_WOOL:
+    price-per-unit: 6
+  YELLOW_WOOL:
+    price-per-unit: 6
+  LIME_WOOL:
+    price-per-unit: 6
+  PINK_WOOL:
+    price-per-unit: 6
+  GRAY_WOOL:
+    price-per-unit: 6
+  LIGHT_GRAY_WOOL:
+    price-per-unit: 6
+  CYAN_WOOL:
+    price-per-unit: 6
+  PURPLE_WOOL:
+    price-per-unit: 6
+  BLUE_WOOL:
+    price-per-unit: 6
+  BROWN_WOOL:
+    price-per-unit: 6
+  GREEN_WOOL:
+    price-per-unit: 6
+  RED_WOOL:
+    price-per-unit: 6
+  BLACK_WOOL:
+    price-per-unit: 6
+  MOSS_CARPET:
+    price-per-unit: 1
+  MOSS_BLOCK:
+    price-per-unit: 2
+  OAK_SLAB:
+    price-per-unit: 4
+  SPRUCE_SLAB:
+    price-per-unit: 4
+  BIRCH_SLAB:
+    price-per-unit: 4
+  JUNGLE_SLAB:
+    price-per-unit: 4
+  ACACIA_SLAB:
+    price-per-unit: 4
+  CHERRY_SLAB:
+    price-per-unit: 4
+  DARK_OAK_SLAB:
+    price-per-unit: 4
+  MANGROVE_SLAB:
+    price-per-unit: 4
+  BAMBOO_SLAB:
+    price-per-unit: 4
+  BAMBOO_MOSAIC_SLAB:
+    price-per-unit: 4
+  CRIMSON_SLAB:
+    price-per-unit: 4
+  WARPED_SLAB:
+    price-per-unit: 4
+  STONE_SLAB:
+    price-per-unit: 4
+  SANDSTONE_SLAB:
+    price-per-unit: 4
+  CUT_SANDSTONE_SLAB:
+    price-per-unit: 4
+  PETRIFIED_OAK_SLAB:
+    price-per-unit: 4
+  COBBLESTONE_SLAB:
+    price-per-unit: 4
+  BRICK_SLAB:
+    price-per-unit: 4
+  STONE_BRICK_SLAB:
+    price-per-unit: 4
+  MUD_BRICK_SLAB:
+    price-per-unit: 4
+  NETHER_BRICK_SLAB:
+    price-per-unit: 4
+  QUARTZ_SLAB:
+    price-per-unit: 4
+  RED_SANDSTONE_SLAB:
+    price-per-unit: 4
+  CUT_RED_SANDSTONE_SLAB:
+    price-per-unit: 4
+  PURPUR_SLAB:
+    price-per-unit: 4
+  PRISMARINE_SLAB:
+    price-per-unit: 4
+  PRISMARINE_BRICK_SLAB:
+    price-per-unit: 4
+  DARK_PRISMARINE_SLAB:
+    price-per-unit: 4
+  SMOOTH_QUARTZ:
+    price-per-unit: 2
+  SMOOTH_RED_SANDSTONE:
+    price-per-unit: 4
+  SMOOTH_SANDSTONE:
+    price-per-unit: 4
+  SMOOTH_STONE:
+    price-per-unit: 4
+  BRICKS:
+    price-per-unit: 5
+  BOOKSHELF:
+    price-per-unit: 125
+  CHISELED_BOOKSHELF:
+    price-per-unit: 40
+  MOSSY_COBBLESTONE:
+    price-per-unit: 8
+  OBSIDIAN:
+    price-per-unit: 10
+  TORCH:
+    price-per-unit: 2
+  END_ROD:
+    price-per-unit: 6
+  PURPUR_BLOCK:
+    price-per-unit: 3
+  PURPUR_PILLAR:
+    price-per-unit: 3
+  PURPUR_STAIRS:
+    price-per-unit: 3
+  CHEST:
+    price-per-unit: 35
+  CRAFTING_TABLE:
+    price-per-unit: 8
+  FURNACE:
+    price-per-unit: 17
+  LADDER:
+    price-per-unit: 5
+  COBBLESTONE_STAIRS:
+    price-per-unit: 4
+  SNOW:
+    price-per-unit: 3
+  ICE:
+    price-per-unit: 3
+  SNOW_BLOCK:
+    price-per-unit: 3
+  CLAY:
+    price-per-unit: 8
+  JUKEBOX:
+    price-per-unit: 100
+  OAK_FENCE:
+    price-per-unit: 4
+  SPRUCE_FENCE:
+    price-per-unit: 4
+  BIRCH_FENCE:
+    price-per-unit: 4
+  JUNGLE_FENCE:
+    price-per-unit: 4
+  ACACIA_FENCE:
+    price-per-unit: 4
+  CHERRY_FENCE:
+    price-per-unit: 4
+  DARK_OAK_FENCE:
+    price-per-unit: 4
+  MANGROVE_FENCE:
+    price-per-unit: 4
+  BAMBOO_FENCE:
+    price-per-unit: 4
+  CRIMSON_FENCE:
+    price-per-unit: 4
+  CARVED_PUMPKIN:
+    price-per-unit: 20
+  JACK_O_LANTERN:
+    price-per-unit: 30
+  NETHERRACK:
+    price-per-unit: 3
+  SOUL_SAND:
+    price-per-unit: 3
+  SOUL_SOIL:
+    price-per-unit: 4
+  BASALT:
+    price-per-unit: 4
+  POLISHED_BASALT:
+    price-per-unit: 4
+  SMOOTH_BASALT:
+    price-per-unit: 4
+  SOUL_TORCH:
+    price-per-unit: 8
+  GLOWSTONE:
+    price-per-unit: 3
+  INFESTED_STONE:
+    price-per-unit: 4
+  INFESTED_COBBLESTONE:
+    price-per-unit: 4
+  STONE_BRICKS:
+    price-per-unit: 4
+  MOSSY_STONE_BRICKS:
+    price-per-unit: 4
+  CRACKED_STONE_BRICKS:
+    price-per-unit: 4
+  CHISELED_STONE_BRICKS:
+    price-per-unit: 4
+  PACKED_MUD:
+    price-per-unit: 4
+  MUD_BRICKS:
+    price-per-unit: 4
+  DEEPSLATE_BRICKS:
+    price-per-unit: 4
+  CRACKED_DEEPSLATE_BRICKS:
+    price-per-unit: 4
+  DEEPSLATE_TILES:
+    price-per-unit: 4
+  CRACKED_DEEPSLATE_TILES:
+    price-per-unit: 4
+  CHISELED_DEEPSLATE:
+    price-per-unit: 4
+  REINFORCED_DEEPSLATE:
+    price-per-unit: 4
+  BROWN_MUSHROOM_BLOCK:
+    price-per-unit: 10
+  RED_MUSHROOM_BLOCK:
+    price-per-unit: 10
+  MUSHROOM_STEM:
+    price-per-unit: 2
+  IRON_BARS:
+    price-per-unit: 1
+  GLASS_PANE:
+    price-per-unit: 3
+  GLOW_LICHEN:
+    price-per-unit: 4
+  BRICK_STAIRS:
+    price-per-unit: 4
+  STONE_BRICK_STAIRS:
+    price-per-unit: 4
+  MUD_BRICK_STAIRS:
+    price-per-unit: 4
+  MYCELIUM:
+    price-per-unit: 5
+  NETHER_BRICKS:
+    price-per-unit: 4
+  CRACKED_NETHER_BRICKS:
+    price-per-unit: 4
+  CHISELED_NETHER_BRICKS:
+    price-per-unit: 4
+  NETHER_BRICK_STAIRS:
+    price-per-unit: 4
+  SCULK:
+    price-per-unit: 4
+  SCULK_VEIN:
+    price-per-unit: 4
+  SCULK_CATALYST:
+    price-per-unit: 20
+  SCULK_SHRIEKER:
+    price-per-unit: 1
+  ENCHANTING_TABLE:
+    price-per-unit: 550
+  END_STONE:
+    price-per-unit: 1
+  END_STONE_BRICKS:
+    price-per-unit: 1
+  DRAGON_EGG:
+    price-per-unit: 2000000000
+  SANDSTONE_STAIRS:
+    price-per-unit: 2
+  ENDER_CHEST:
+    price-per-unit: 150
+  OAK_STAIRS:
+    price-per-unit: 4
+  SPRUCE_STAIRS:
+    price-per-unit: 4
+  BIRCH_STAIRS:
+    price-per-unit: 4
+  JUNGLE_STAIRS:
+    price-per-unit: 4
+  ACACIA_STAIRS:
+    price-per-unit: 4
+  CHERRY_STAIRS:
+    price-per-unit: 4
+  DARK_OAK_STAIRS:
+    price-per-unit: 4
+  MANGROVE_STAIRS:
+    price-per-unit: 4
+  BAMBOO_STAIRS:
+    price-per-unit: 4
+  BAMBOO_MOSAIC_STAIRS:
+    price-per-unit: 4
+  CRIMSON_STAIRS:
+    price-per-unit: 4
+  WARPED_STAIRS:
+    price-per-unit: 4
+  BEACON:
+    price-per-unit: 8250
+  ANVIL:
+    price-per-unit: 130
+  CHIPPED_ANVIL:
+    price-per-unit: 50
+  DAMAGED_ANVIL:
+    price-per-unit: 30
+  CHISELED_QUARTZ_BLOCK:
+    price-per-unit: 3
+  QUARTZ_BLOCK:
+    price-per-unit: 4
+  QUARTZ_BRICKS:
+    price-per-unit: 2
+  QUARTZ_PILLAR:
+    price-per-unit: 2
+  QUARTZ_STAIRS:
+    price-per-unit: 4
+  WHITE_TERRACOTTA:
+    price-per-unit: 6
+  ORANGE_TERRACOTTA:
+    price-per-unit: 6
+  MAGENTA_TERRACOTTA:
+    price-per-unit: 6
+  LIGHT_BLUE_TERRACOTTA:
+    price-per-unit: 6
+  YELLOW_TERRACOTTA:
+    price-per-unit: 6
+  LIME_TERRACOTTA:
+    price-per-unit: 6
+  PINK_TERRACOTTA:
+    price-per-unit: 6
+  GRAY_TERRACOTTA:
+    price-per-unit: 6
+  LIGHT_GRAY_TERRACOTTA:
+    price-per-unit: 6
+  CYAN_TERRACOTTA:
+    price-per-unit: 6
+  PURPLE_TERRACOTTA:
+    price-per-unit: 6
+  BLUE_TERRACOTTA:
+    price-per-unit: 6
+  BROWN_TERRACOTTA:
+    price-per-unit: 6
+  GREEN_TERRACOTTA:
+    price-per-unit: 6
+  RED_TERRACOTTA:
+    price-per-unit: 6
+  BLACK_TERRACOTTA:
+    price-per-unit: 6
+  HAY_BLOCK:
+    price-per-unit: 185
+  WHITE_CARPET:
+    price-per-unit: 2
+  ORANGE_CARPET:
+    price-per-unit: 2
+  MAGENTA_CARPET:
+    price-per-unit: 2
+  LIGHT_BLUE_CARPET:
+    price-per-unit: 2
+  YELLOW_CARPET:
+    price-per-unit: 2
+  LIME_CARPET:
+    price-per-unit: 2
+  PINK_CARPET:
+    price-per-unit: 2
+  GRAY_CARPET:
+    price-per-unit: 2
+  LIGHT_GRAY_CARPET:
+    price-per-unit: 2
+  CYAN_CARPET:
+    price-per-unit: 2
+  PURPLE_CARPET:
+    price-per-unit: 2
+  BLUE_CARPET:
+    price-per-unit: 2
+  BROWN_CARPET:
+    price-per-unit: 2
+  GREEN_CARPET:
+    price-per-unit: 2
+  RED_CARPET:
+    price-per-unit: 2
+  BLACK_CARPET:
+    price-per-unit: 2
+  TERRACOTTA:
+    price-per-unit: 2
+  PACKED_ICE:
+    price-per-unit: 8
+  WHITE_STAINED_GLASS:
+    price-per-unit: 6
+  ORANGE_STAINED_GLASS:
+    price-per-unit: 6
+  MAGENTA_STAINED_GLASS:
+    price-per-unit: 6
+  LIGHT_BLUE_STAINED_GLASS:
+    price-per-unit: 6
+  YELLOW_STAINED_GLASS:
+    price-per-unit: 6
+  LIME_STAINED_GLASS:
+    price-per-unit: 6
+  PINK_STAINED_GLASS:
+    price-per-unit: 6
+  GRAY_STAINED_GLASS:
+    price-per-unit: 6
+  LIGHT_GRAY_STAINED_GLASS:
+    price-per-unit: 6
+  CYAN_STAINED_GLASS:
+    price-per-unit: 6
+  PURPLE_STAINED_GLASS:
+    price-per-unit: 6
+  BLUE_STAINED_GLASS:
+    price-per-unit: 6
+  BROWN_STAINED_GLASS:
+    price-per-unit: 6
+  GREEN_STAINED_GLASS:
+    price-per-unit: 6
+  RED_STAINED_GLASS:
+    price-per-unit: 6
+  BLACK_STAINED_GLASS:
+    price-per-unit: 6
+  WHITE_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  ORANGE_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  MAGENTA_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  LIGHT_BLUE_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  YELLOW_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  LIME_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  PINK_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  GRAY_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  LIGHT_GRAY_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  CYAN_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  PURPLE_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  BLUE_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  BROWN_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  GREEN_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  RED_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  BLACK_STAINED_GLASS_PANE:
+    price-per-unit: 3
+  PRISMARINE:
+    price-per-unit: 4
+  PRISMARINE_BRICKS:
+    price-per-unit: 4
+  DARK_PRISMARINE:
+    price-per-unit: 3
+  PRISMARINE_STAIRS:
+    price-per-unit: 4
+  PRISMARINE_BRICK_STAIRS:
+    price-per-unit: 4
+  DARK_PRISMARINE_STAIRS:
+    price-per-unit: 4
+  RED_SANDSTONE:
+    price-per-unit: 3
+  CHISELED_RED_SANDSTONE:
+    price-per-unit: 4
+  CUT_RED_SANDSTONE:
+    price-per-unit: 4
+  RED_SANDSTONE_STAIRS:
+    price-per-unit: 2
+  MAGMA_BLOCK:
+    price-per-unit: 5
+  RED_NETHER_BRICKS:
+    price-per-unit: 4
+  BONE_BLOCK:
+    price-per-unit: 10
+  SHULKER_BOX:
+    price-per-unit: 75
+  WHITE_SHULKER_BOX:
+    price-per-unit: 75
+  ORANGE_SHULKER_BOX:
+    price-per-unit: 75
+  MAGENTA_SHULKER_BOX:
+    price-per-unit: 75
+  LIGHT_BLUE_SHULKER_BOX:
+    price-per-unit: 75
+  YELLOW_SHULKER_BOX:
+    price-per-unit: 75
+  LIME_SHULKER_BOX:
+    price-per-unit: 75
+  PINK_SHULKER_BOX:
+    price-per-unit: 75
+  GRAY_SHULKER_BOX:
+    price-per-unit: 75
+  LIGHT_GRAY_SHULKER_BOX:
+    price-per-unit: 75
+  CYAN_SHULKER_BOX:
+    price-per-unit: 75
+  PURPLE_SHULKER_BOX:
+    price-per-unit: 75
+  BLUE_SHULKER_BOX:
+    price-per-unit: 75
+  BROWN_SHULKER_BOX:
+    price-per-unit: 75
+  GREEN_SHULKER_BOX:
+    price-per-unit: 75
+  RED_SHULKER_BOX:
+    price-per-unit: 75
+  BLACK_SHULKER_BOX:
+    price-per-unit: 75
+  WHITE_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  ORANGE_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  MAGENTA_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  LIGHT_BLUE_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  YELLOW_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  LIME_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  PINK_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  GRAY_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  LIGHT_GRAY_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  CYAN_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  PURPLE_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  BLUE_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  BROWN_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  GREEN_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  RED_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  BLACK_GLAZED_TERRACOTTA:
+    price-per-unit: 3
+  SKULL_POTTERY_SHERD:
+    price-per-unit: 10
+  SHELTER_POTTERY_SHERD:
+    price-per-unit: 10
+  SHEAF_POTTERY_SHERD:
+    price-per-unit: 10
+  PRIZE_POTTERY_SHERD:
+    price-per-unit: 10
+  PLENTY_POTTERY_SHERD:
+    price-per-unit: 10
+  MOURNER_POTTERY_SHERD:
+    price-per-unit: 10
+  MINER_POTTERY_SHERD:
+    price-per-unit: 10
+  HOWL_POTTERY_SHERD:
+    price-per-unit: 10
+  HEARTBREAK_POTTERY_SHERD:
+    price-per-unit: 10
+  HEART_POTTERY_SHERD:
+    price-per-unit: 10
+  FRIEND_POTTERY_SHERD:
+    price-per-unit: 10
+  EXPLORER_POTTERY_SHERD:
+    price-per-unit: 10
+  DANGER_POTTERY_SHERD:
+    price-per-unit: 10
+  BURN_POTTERY_SHERD:
+    price-per-unit: 10
+  BREWER_POTTERY_SHERD:
+    price-per-unit: 10
+  BLADE_POTTERY_SHERD:
+    price-per-unit: 10
+  ARMS_UP_POTTERY_SHERD:
+    price-per-unit: 10
+  ARCHER_POTTERY_SHERD:
+    price-per-unit: 10
+  ANGLER_POTTERY_SHERD:
+    price-per-unit: 10
+  WHITE_CONCRETE:
+    price-per-unit: 8
+  ORANGE_CONCRETE:
+    price-per-unit: 8
+  MAGENTA_CONCRETE:
+    price-per-unit: 8
+  LIGHT_BLUE_CONCRETE:
+    price-per-unit: 8
+  YELLOW_CONCRETE:
+    price-per-unit: 8
+  LIME_CONCRETE:
+    price-per-unit: 8
+  PINK_CONCRETE:
+    price-per-unit: 8
+  GRAY_CONCRETE:
+    price-per-unit: 8
+  LIGHT_GRAY_CONCRETE:
+    price-per-unit: 8
+  CYAN_CONCRETE:
+    price-per-unit: 8
+  PURPLE_CONCRETE:
+    price-per-unit: 8
+  BLUE_CONCRETE:
+    price-per-unit: 8
+  BROWN_CONCRETE:
+    price-per-unit: 8
+  GREEN_CONCRETE:
+    price-per-unit: 8
+  RED_CONCRETE:
+    price-per-unit: 8
+  BLACK_CONCRETE:
+    price-per-unit: 8
+  WHITE_CONCRETE_POWDER:
+    price-per-unit: 4
+  ORANGE_CONCRETE_POWDER:
+    price-per-unit: 4
+  MAGENTA_CONCRETE_POWDER:
+    price-per-unit: 4
+  LIGHT_BLUE_CONCRETE_POWDER:
+    price-per-unit: 4
+  YELLOW_CONCRETE_POWDER:
+    price-per-unit: 4
+  LIME_CONCRETE_POWDER:
+    price-per-unit: 4
+  PINK_CONCRETE_POWDER:
+    price-per-unit: 4
+  GRAY_CONCRETE_POWDER:
+    price-per-unit: 4
+  LIGHT_GRAY_CONCRETE_POWDER:
+    price-per-unit: 4
+  CYAN_CONCRETE_POWDER:
+    price-per-unit: 4
+  PURPLE_CONCRETE_POWDER:
+    price-per-unit: 4
+  BLUE_CONCRETE_POWDER:
+    price-per-unit: 4
+  BROWN_CONCRETE_POWDER:
+    price-per-unit: 4
+  GREEN_CONCRETE_POWDER:
+    price-per-unit: 4
+  RED_CONCRETE_POWDER:
+    price-per-unit: 4
+  BLACK_CONCRETE_POWDER:
+    price-per-unit: 4
+  TURTLE_EGG:
+    price-per-unit: 20
+  SNIFFER_EGG:
+    price-per-unit: 30
+  DEAD_TUBE_CORAL_BLOCK:
+    price-per-unit: 8
+  DEAD_BRAIN_CORAL_BLOCK:
+    price-per-unit: 8
+  DEAD_BUBBLE_CORAL_BLOCK:
+    price-per-unit: 8
+  DEAD_FIRE_CORAL_BLOCK:
+    price-per-unit: 8
+  DEAD_HORN_CORAL_BLOCK:
+    price-per-unit: 8
+  TUBE_CORAL_BLOCK:
+    price-per-unit: 8
+  BRAIN_CORAL_BLOCK:
+    price-per-unit: 8
+  BUBBLE_CORAL_BLOCK:
+    price-per-unit: 8
+  FIRE_CORAL_BLOCK:
+    price-per-unit: 8
+  HORN_CORAL_BLOCK:
+    price-per-unit: 8
+  BLUE_ICE:
+    price-per-unit: 80
+  CONDUIT:
+    price-per-unit: 600
+  POLISHED_GRANITE_STAIRS:
+    price-per-unit: 4
+  SMOOTH_RED_SANDSTONE_STAIRS:
+    price-per-unit: 4
+  MOSSY_STONE_BRICK_STAIRS:
+    price-per-unit: 4
+  POLISHED_DIORITE_STAIRS:
+    price-per-unit: 4
+  MOSSY_COBBLESTONE_STAIRS:
+    price-per-unit: 4
+  END_STONE_BRICK_STAIRS:
+    price-per-unit: 4
+  STONE_STAIRS:
+    price-per-unit: 4
+  SMOOTH_SANDSTONE_STAIRS:
+    price-per-unit: 4
+  SMOOTH_QUARTZ_STAIRS:
+    price-per-unit: 4
+  GRANITE_STAIRS:
+    price-per-unit: 4
+  ANDESITE_STAIRS:
+    price-per-unit: 4
+  RED_NETHER_BRICK_STAIRS:
+    price-per-unit: 4
+  POLISHED_ANDESITE_STAIRS:
+    price-per-unit: 4
+  DIORITE_STAIRS:
+    price-per-unit: 4
+  COBBLED_DEEPSLATE_STAIRS:
+    price-per-unit: 4
+  DEEPSLATE_BRICK_STAIRS:
+    price-per-unit: 4
+  DEEPSLATE_TILE_STAIRS:
+    price-per-unit: 4
+  POLISHED_GRANITE_SLAB:
+    price-per-unit: 4
+  SMOOTH_RED_SANDSTONE_SLAB:
+    price-per-unit: 4
+  MOSSY_STONE_BRICK_SLAB:
+    price-per-unit: 4
+  POLISHED_DIORITE_SLAB:
+    price-per-unit: 4
+  MOSSY_COBBLESTONE_SLAB:
+    price-per-unit: 4
+  END_STONE_BRICK_SLAB:
+    price-per-unit: 4
+  SMOOTH_SANDSTONE_SLAB:
+    price-per-unit: 4
+  SMOOTH_QUARTZ_SLAB:
+    price-per-unit: 4
+  GRANITE_SLAB:
+    price-per-unit: 4
+  ANDESITE_SLAB:
+    price-per-unit: 4
+  RED_NETHER_BRICK_SLAB:
+    price-per-unit: 4
+  POLISHED_ANDESITE_SLAB:
+    price-per-unit: 4
+  DIORITE_SLAB:
+    price-per-unit: 4
+  COBBLED_DEEPSLATE_SLAB:
+    price-per-unit: 4
+  POLISHED_DEEPSLATE_SLAB:
+    price-per-unit: 4
+  DEEPSLATE_BRICK_SLAB:
+    price-per-unit: 4
+  SCAFFOLDING:
+    price-per-unit: 4
+  REDSTONE_TORCH:
+    price-per-unit: 55
+  REPEATER:
+    price-per-unit: 140
+  COMPARATOR:
+    price-per-unit: 70
+  PISTON:
+    price-per-unit: 90
+  STICKY_PISTON:
+    price-per-unit: 110
+  SLIME_BLOCK:
+    price-per-unit: 65
+  HONEY_BLOCK:
+    price-per-unit: 2
+  OBSERVER:
+    price-per-unit: 130
+  HOPPER:
+    price-per-unit: 65
+  DISPENSER:
+    price-per-unit: 55
+  DROPPER:
+    price-per-unit: 10
+  LECTERN:
+    price-per-unit: 10
+  TARGET:
+    price-per-unit: 300
+  LEVER:
+    price-per-unit: 4
+  LIGHTNING_ROD:
+    price-per-unit: 50
+  DAYLIGHT_DETECTOR:
+    price-per-unit: 15
+  SCULK_SENSOR:
+    price-per-unit: 0.2
+  CALIBRATED_SCULK_SENSOR:
+    price-per-unit: 20
+  TRIPWIRE_HOOK:
+    price-per-unit: 1
+  TRAPPED_CHEST:
+    price-per-unit: 35
+  TNT:
+    price-per-unit: 40
+  REDSTONE_LAMP:
+    price-per-unit: 30
+  NOTE_BLOCK:
+    price-per-unit: 30
+  STONE_BUTTON:
+    price-per-unit: 2
+  POLISHED_BLACKSTONE_BUTTON:
+    price-per-unit: 0.25
+  OAK_BUTTON:
+    price-per-unit: 4
+  SPRUCE_BUTTON:
+    price-per-unit: 4
+  BIRCH_BUTTON:
+    price-per-unit: 4
+  JUNGLE_BUTTON:
+    price-per-unit: 4
+  ACACIA_BUTTON:
+    price-per-unit: 4
+  CHERRY_BUTTON:
+    price-per-unit: 4
+  DARK_OAK_BUTTON:
+    price-per-unit: 4
+  MANGROVE_BUTTON:
+    price-per-unit: 4
+  BAMBOO_BUTTON:
+    price-per-unit: 4
+  CRIMSON_BUTTON:
+    price-per-unit: 4
+  WARPED_BUTTON:
+    price-per-unit: 4
+  STONE_PRESSURE_PLATE:
+    price-per-unit: 2
+  POLISHED_BLACKSTONE_PRESSURE_PLATE:
+    price-per-unit: 4
+  LIGHT_WEIGHTED_PRESSURE_PLATE:
+    price-per-unit: 10
+  HEAVY_WEIGHTED_PRESSURE_PLATE:
+    price-per-unit: 5
+  OAK_PRESSURE_PLATE:
+    price-per-unit: 4
+  SPRUCE_PRESSURE_PLATE:
+    price-per-unit: 4
+  BIRCH_PRESSURE_PLATE:
+    price-per-unit: 4
+  JUNGLE_PRESSURE_PLATE:
+    price-per-unit: 4
+  ACACIA_PRESSURE_PLATE:
+    price-per-unit: 4
+  CHERRY_PRESSURE_PLATE:
+    price-per-unit: 4
+  DARK_OAK_PRESSURE_PLATE:
+    price-per-unit: 4
+  MANGROVE_PRESSURE_PLATE:
+    price-per-unit: 4
+  BAMBOO_PRESSURE_PLATE:
+    price-per-unit: 4
+  CRIMSON_PRESSURE_PLATE:
+    price-per-unit: 4
+  WARPED_PRESSURE_PLATE:
+    price-per-unit: 4
+  IRON_DOOR:
+    price-per-unit: 10
+  OAK_DOOR:
+    price-per-unit: 8
+  SPRUCE_DOOR:
+    price-per-unit: 8
+  BIRCH_DOOR:
+    price-per-unit: 8
+  JUNGLE_DOOR:
+    price-per-unit: 8
+  ACACIA_DOOR:
+    price-per-unit: 8
+  CHERRY_DOOR:
+    price-per-unit: 8
+  DARK_OAK_DOOR:
+    price-per-unit: 8
+  MANGROVE_DOOR:
+    price-per-unit: 8
+  BAMBOO_DOOR:
+    price-per-unit: 8
+  CRIMSON_DOOR:
+    price-per-unit: 8
+  WARPED_DOOR:
+    price-per-unit: 8
+  IRON_TRAPDOOR:
+    price-per-unit: 6
+  OAK_TRAPDOOR:
+    price-per-unit: 4
+  SPRUCE_TRAPDOOR:
+    price-per-unit: 4
+  BIRCH_TRAPDOOR:
+    price-per-unit: 4
+  JUNGLE_TRAPDOOR:
+    price-per-unit: 4
+  ACACIA_TRAPDOOR:
+    price-per-unit: 4
+  CHERRY_TRAPDOOR:
+    price-per-unit: 4
+  DARK_OAK_TRAPDOOR:
+    price-per-unit: 4
+  MANGROVE_TRAPDOOR:
+    price-per-unit: 4
+  BAMBOO_TRAPDOOR:
+    price-per-unit: 4
+  CRIMSON_TRAPDOOR:
+    price-per-unit: 4
+  WARPED_TRAPDOOR:
+    price-per-unit: 4
+  OAK_FENCE_GATE:
+    price-per-unit: 4
+  SPRUCE_FENCE_GATE:
+    price-per-unit: 4
+  BIRCH_FENCE_GATE:
+    price-per-unit: 4
+  JUNGLE_FENCE_GATE:
+    price-per-unit: 4
+  ACACIA_FENCE_GATE:
+    price-per-unit: 4
+  CHERRY_FENCE_GATE:
+    price-per-unit: 4
+  DARK_OAK_FENCE_GATE:
+    price-per-unit: 4
+  MANGROVE_FENCE_GATE:
+    price-per-unit: 4
+  BAMBOO_FENCE_GATE:
+    price-per-unit: 4
+  CRIMSON_FENCE_GATE:
+    price-per-unit: 4
+  WARPED_FENCE_GATE:
+    price-per-unit: 4
+  POWERED_RAIL:
+    price-per-unit: 20
+  DETECTOR_RAIL:
+    price-per-unit: 25
+  RAIL:
+    price-per-unit: 6
+  ACTIVATOR_RAIL:
+    price-per-unit: 7
+  MINECART:
+    price-per-unit: 25
+  CHEST_MINECART:
+    price-per-unit: 10
+  TNT_MINECART:
+    price-per-unit: 150
+  HOPPER_MINECART:
+    price-per-unit: 40
+  CARROT_ON_A_STICK:
+    price-per-unit: 15
+  WARPED_FUNGUS_ON_A_STICK:
+    price-per-unit: 2
+  OAK_BOAT:
+    price-per-unit: 4
+  OAK_CHEST_BOAT:
+    price-per-unit: 6
+  SPRUCE_BOAT:
+    price-per-unit: 4
+  SPRUCE_CHEST_BOAT:
+    price-per-unit: 6
+  BIRCH_BOAT:
+    price-per-unit: 4
+  BIRCH_CHEST_BOAT:
+    price-per-unit: 6
+  JUNGLE_BOAT:
+    price-per-unit: 4
+  JUNGLE_CHEST_BOAT:
+    price-per-unit: 6
+  ACACIA_BOAT:
+    price-per-unit: 4
+  ACACIA_CHEST_BOAT:
+    price-per-unit: 6
+  CHERRY_BOAT:
+    price-per-unit: 4
+  CHERRY_CHEST_BOAT:
+    price-per-unit: 6
+  DARK_OAK_BOAT:
+    price-per-unit: 4
+  DARK_OAK_CHEST_BOAT:
+    price-per-unit: 6
+  MANGROVE_BOAT:
+    price-per-unit: 4
+  MANGROVE_CHEST_BOAT:
+    price-per-unit: 6
+  BAMBOO_RAFT:
+    price-per-unit: 6
+  TURTLE_SCUTE:
+    price-per-unit: 14
+  APPLE:
+    price-per-unit: 3
+  STICK:
+    price-per-unit: 2
+  MUSHROOM_STEW:
+    price-per-unit: 3
+  BREAD:
+    price-per-unit: 50
+  FLINT:
+    price-per-unit: 2
+  PAINTING:
+    price-per-unit: 8
+  GOLDEN_APPLE:
+    price-per-unit: 20
+  ENCHANTED_GOLDEN_APPLE:
+    price-per-unit: 10000
+  OAK_SIGN:
+    price-per-unit: 4
+  SPRUCE_SIGN:
+    price-per-unit: 4
+  BIRCH_SIGN:
+    price-per-unit: 4
+  JUNGLE_SIGN:
+    price-per-unit: 4
+  ACACIA_SIGN:
+    price-per-unit: 4
+  CHERRY_SIGN:
+    price-per-unit: 4
+  DARK_OAK_SIGN:
+    price-per-unit: 4
+  MANGROVE_SIGN:
+    price-per-unit: 4
+  BAMBOO_SIGN:
+    price-per-unit: 4
+  CRIMSON_SIGN:
+    price-per-unit: 4
+  WARPED_SIGN:
+    price-per-unit: 4
+  OAK_HANGING_SIGN:
+    price-per-unit: 10
+  SPRUCE_HANGING_SIGN:
+    price-per-unit: 10
+  BIRCH_HANGING_SIGN:
+    price-per-unit: 10
+  JUNGLE_HANGING_SIGN:
+    price-per-unit: 10
+  ACACIA_HANGING_SIGN:
+    price-per-unit: 10
+  CHERRY_HANGING_SIGN:
+    price-per-unit: 10
+  DARK_OAK_HANGING_SIGN:
+    price-per-unit: 10
+  MANGROVE_HANGING_SIGN:
+    price-per-unit: 10
+  BAMBOO_HANGING_SIGN:
+    price-per-unit: 10
+  CRIMSON_HANGING_SIGN:
+    price-per-unit: 10
+  WARPED_HANGING_SIGN:
+    price-per-unit: 10
+  DRIED_KELP_BLOCK:
+    price-per-unit: 165
+  PAPER:
+    price-per-unit: 10
+  BOOK:
+    price-per-unit: 70
+  EGG:
+    price-per-unit: 2
+  BONE:
+    price-per-unit: 1
+  SUGAR:
+    price-per-unit: 3
+  CAKE:
+    price-per-unit: 200
+  WHITE_BED:
+    price-per-unit: 50
+  ORANGE_BED:
+    price-per-unit: 50
+  MAGENTA_BED:
+    price-per-unit: 50
+  LIGHT_BLUE_BED:
+    price-per-unit: 50
+  YELLOW_BED:
+    price-per-unit: 50
+  LIME_BED:
+    price-per-unit: 50
+  PINK_BED:
+    price-per-unit: 50
+  GRAY_BED:
+    price-per-unit: 50
+  LIGHT_GRAY_BED:
+    price-per-unit: 50
+  CYAN_BED:
+    price-per-unit: 50
+  PURPLE_BED:
+    price-per-unit: 50
+  BLUE_BED:
+    price-per-unit: 50
+  BROWN_BED:
+    price-per-unit: 50
+  GREEN_BED:
+    price-per-unit: 50
+  RED_BED:
+    price-per-unit: 50
+  BLACK_BED:
+    price-per-unit: 50
+  COOKIE:
+    price-per-unit: 4
+  MAP:
+    price-per-unit: 20
+  MELON_SLICE:
+    price-per-unit: 3
+  DRIED_KELP:
+    price-per-unit: 12
+  GLASS_BOTTLE:
+    price-per-unit: 6
+  FERMENTED_SPIDER_EYE:
+    price-per-unit: 5
+  BLAZE_POWDER:
+    price-per-unit: 0.5
+  BREWING_STAND:
+    price-per-unit: 16
+  CAULDRON:
+    price-per-unit: 15
+  ENDER_EYE:
+    price-per-unit: 3
+  GLISTERING_MELON_SLICE:
+    price-per-unit: 3
+  GOLDEN_CARROT:
+    price-per-unit: 20
+  WRITTEN_BOOK:
+    price-per-unit: 16
+  END_CRYSTAL:
+    price-per-unit: 50
+  NETHER_STAR:
+    price-per-unit: 5000
+  POPPED_CHORUS_FRUIT:
+    price-per-unit: 4
+  SPECTRAL_ARROW:
+    price-per-unit: 18
+  ARROW:
+    price-per-unit: 1.5
+  SHIELD:
+    price-per-unit: 10
+  BELL:
+    price-per-unit: 45
+  BEE_NEST:
+    price-per-unit: 110
+  HONEYCOMB:
+    price-per-unit: 5
+  HONEY_BOTTLE:
+    price-per-unit: 5
+  RESPAWN_ANCHOR:
+    price-per-unit: 100
+  POINTED_DRIPSTONE:
+    price-per-unit: 8
+  CANDLE:
+    price-per-unit: 20
+  WHITE_CANDLE:
+    price-per-unit: 20
+  ORANGE_CANDLE:
+    price-per-unit: 20
+  MAGENTA_CANDLE:
+    price-per-unit: 20
+  LIGHT_BLUE_CANDLE:
+    price-per-unit: 20
+  YELLOW_CANDLE:
+    price-per-unit: 20
+  LIME_CANDLE:
+    price-per-unit: 20
+  PINK_CANDLE:
+    price-per-unit: 20
+  GRAY_CANDLE:
+    price-per-unit: 20
+  LIGHT_GRAY_CANDLE:
+    price-per-unit: 20
+  CYAN_CANDLE:
+    price-per-unit: 20
+  PURPLE_CANDLE:
+    price-per-unit: 20
+  BLUE_CANDLE:
+    price-per-unit: 20
+  BROWN_CANDLE:
+    price-per-unit: 20
+  GREEN_CANDLE:
+    price-per-unit: 20
+  RED_CANDLE:
+    price-per-unit: 20
+  BLACK_CANDLE:
+    price-per-unit: 20

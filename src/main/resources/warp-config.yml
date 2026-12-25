@@ -1,0 +1,24 @@
+teleport-duration: 5
+
+messages:
+  only-players: "&cOnly players can use this command!"
+  no-permission: "&cYou don't have permission to use this command."
+  reload-success: "&7Configuration reloaded."
+  successful-set: "&7Warp &#00c1fe%warp% &7has been set to your location."
+  successful-delete: "&b%warp% &7warp has been removed from the database."
+  teleport-cancelled-movement: "&cTeleportation cancelled because you moved."
+  teleport-message: "&7Teleporting in &#00c1fe%countdown% &7seconds..."
+  teleport-success: "&7Teleported to warp &#00c1fe%warp%."
+  invalid-warp: "&7Warp &#00c1fe%warp% &7does not exist."
+  warp-deleted: "&7Warp &#00c1fe%warp% &7has been successfully deleted."
+
+sounds:
+  no-permission: entity.villager.no
+  teleporting: entity.player.levelup
+  teleported: entity.enderman.teleport
+  teleport-cancelled: entity.villager.no
+  warp-set: entity.experience_orb.pickup
+  warp-deleted: entity.experience_orb.pickup
+  invalid-warp: entity.villager.no
+  reload-success: entity.experience_orb.pickup
+

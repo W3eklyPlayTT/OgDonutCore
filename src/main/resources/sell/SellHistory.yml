@@ -1,0 +1,28 @@
+Title: 'ѕᴇʟʟ ʜɪѕᴛᴏʀʏ (page %page%)'
+Size: 54
+Navigation:
+  Next-Page:
+    slot: 53
+    material: ARROW
+    name: '&#00f986ɴᴇхᴛ'
+    lore:
+      - '&fClick to go to the next page'
+  Prev-Page:
+    slot: 45
+    material: ARROW
+    name: '&#00f986ʙᴀᴄᴋ'
+    lore:
+      - '&fClick to go to the previous page'
+Spent-Lore:
+  - '&fᴛᴏᴛᴀʟ ᴘʀɪᴄᴇ: &#00f986$%spent%'
+  - '&fᴛᴏᴛᴀʟ ᴀᴍᴏᴜɴᴛ: &f%amount%'
+
+Items:
+  Sort:
+    slot: 49
+    material: HOPPER
+    name: '&#00f986ѕᴇʟʟ ʜɪѕᴛᴏʀʏ'
+    lore:
+      - '&fClick to sort'
+      - ' '
+      - "&7(%sort-type%)"

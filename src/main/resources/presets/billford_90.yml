@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 25
+  item-2:
+    material: SPRUCE_LOG
+    amount: 9
+trade-item:
+  material: CAMPFIRE

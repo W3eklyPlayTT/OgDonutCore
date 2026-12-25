@@ -1,0 +1,23 @@
+Title: "&7ᴄᴏɴꜰɪʀᴍ ѕᴇʟʟ"
+Size: 27
+items:
+  decline:
+    material: "RED_STAINED_GLASS_PANE"
+    slot: 11
+    display-name: "&#ee340bᴅᴇᴄʟɪɴᴇ"
+    lore:
+      - "&fClick to cancel"
+
+  contents:
+    slot: 13
+    display-name: "&#34ee80ʟᴏᴏᴛ"
+    lore:
+      - "&#34ee80%amount% &f%item%"
+
+  confirm:
+    material: "LIME_STAINED_GLASS_PANE"
+    slot: 15
+    display-name: "&#3fee0bᴄᴏɴꜰɪʀᴍ"
+    lore:
+      - "&fClick to sell all items"
+      - "&7($%items-value%)"

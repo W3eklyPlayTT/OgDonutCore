@@ -1,0 +1,10 @@
+enabled: true
+required-items:
+  item-1:
+    material: DIRT
+    amount: 26
+  item-2:
+    material: COPPER_INGOT
+    amount: 16
+trade-item:
+  material: EMERALD
