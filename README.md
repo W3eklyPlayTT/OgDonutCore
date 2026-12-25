@@ -23,7 +23,7 @@ Run `mvn clean package`. The shaded plugin JAR is written to `target/OgDonutCore
 
 ## Release
 
-Download the Minecraft 1.21.11 build from the [1.21.11 release](https://github.com/HashimStudios/OgDonutCore/releases/tag/1.21.11).
+Download the Minecraft 1.21.11 build from the [1.21.11 release](https://github.com/W3eklyPlayTT/OgDonutCore/releases/tag/1.21.11).
 
 ## License and attribution
 
